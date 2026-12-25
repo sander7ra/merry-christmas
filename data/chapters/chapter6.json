@@ -1,0 +1,1121 @@
+{
+    "chapter": 6,
+    "title": "Nochebuena",
+    "scenes": [
+        {
+            "id": "chapter6_scene1",
+            "background": "assets/backgrounds/kitchen.jpg",
+            "backgroundFallback": "assets/backgrounds/bedroom.jpg",
+            "music": "audio/music/cap1-2.mp3",
+            "dialogue": [
+                {
+                    "speaker": "",
+                    "text": "24 de diciembre de 2043."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡HOY ES EL DÍA!",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Si ven que algo se quemó, yo no fui."
+                },
+                {
+                    "speaker": "",
+                    "text": "¿No habíamos hablado de esto?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Ya sé, ya sé. Nada se quemó."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Ay! Papá me ayudó a hacer el bizcocho de tres leches. SALIÓ BIEN.",
+                    "overlayImage": "assets/icons/cake.png"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Mira!",
+                    "textBy": {
+                        "variable": "cakeStyle",
+                        "cases": {
+                            "cream": "¡Tres leches con crema batida y poquito azúcar, justo como dijimos!",
+                            "star": "¡El pastel de tres leches quedó delicioso! Le hice una estrellita de crema.",
+                            "simple": "¡Tres leches clásico, con una capa de crema! Y quedó redondito."
+                        },
+                        "default": "¡Un pastel de tres leches! Esta vez quedó precioso."
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "No me comí la parte de arriba, eh.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/neutral.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Y el de al lado?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "...",
+                    "character": {
+                        "sprite": "assets/characters/Samael/shock.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Ese no cuenta."
+                },
+                {
+                    "speaker": "",
+                    "text": "Samael aparta la mirada, pero hay crema en la comisura de su boca."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Caja, libreta, plato... a ver, no puedo cargarlo todo.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/focused.png"
+                    },
+                    "id": "ev6_1_11_0"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Seguro se me va a olvidar el regalo arriba de mi cama.",
+                    "id": "ev6_1_11_1"
+                },
+                {
+                    "speaker": "",
+                    "text": "Ponlo delante de la puerta.",
+                    "id": "ev6_1_11_2"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Ahhh, sí! Buena idea.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/excited.png"
+                    },
+                    "id": "ev6_1_11_3"
+                },
+                {
+                    "speaker": "",
+                    "text": "Samael deja la caja junto a la puerta y coloca encima el papel de las instrucciones.",
+                    "id": "ev6_1_11_4"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "La lista está bastante arrugada.",
+                    "id": "ev6_1_11_5"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Ay, mira. Ya casi ni se ve lo que escribí al principio.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/soft_smile.png"
+                    },
+                    "id": "ev6_1_11_6"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Ahora está llena de cosas que tachamos.",
+                    "id": "ev6_1_11_7"
+                },
+                {
+                    "speaker": "",
+                    "text": "Y de dibujos.",
+                    "id": "ev6_1_11_8"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Son dibujos MUY necesarios.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/smug.png"
+                    },
+                    "id": "ev6_1_11_9"
+                },
+                {
+                    "speaker": "",
+                    "text": "Uno es una galleta con piernas.",
+                    "id": "ev6_1_11_10"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡JAJA! Esa galleta soy yo.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/laughing.png"
+                    },
+                    "id": "ev6_1_11_11"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Bueno, pastel hecho. ¿Qué más?",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    },
+                    "hideOverlay": true
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Déjame revisar todo una última vez."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¿Qué nos falta?",
+                    "id": "christmas_check",
+                    "choices": [
+                        {
+                            "text": "Que tú también disfrutes de la noche.",
+                            "effects": {
+                                "samaelHappiness": 2
+                            },
+                            "next": "christmas_check_1"
+                        },
+                        {
+                            "text": "Revisar que estén las cartas y los regalos.",
+                            "effects": {
+                                "samaelHappiness": 1
+                            },
+                            "next": "christmas_check_2"
+                        },
+                        {
+                            "text": "No te preocupes tanto. Ya está todo.",
+                            "effects": {
+                                "samaelHappiness": 1
+                            },
+                            "next": "christmas_check_3"
+                        }
+                    ]
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Ah…",
+                    "character": {
+                        "sprite": "assets/characters/Samael/neutral.png",
+                        "position": "right"
+                    },
+                    "id": "christmas_check_1"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Eso no lo apunté."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Voy a tratar de acordarme también.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    },
+                    "next": "christmas_check_join"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Exactamente!",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    },
+                    "id": "christmas_check_2"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Voy a llevar la caja con cuidado.",
+                    "next": "christmas_check_join"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Sí.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/dreamy.png",
+                        "position": "right"
+                    },
+                    "id": "christmas_check_3"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¿Te das cuenta de que al final sí lo hicimos?",
+                    "next": "christmas_check_join"
+                },
+                {
+                    "speaker": "",
+                    "text": "",
+                    "id": "christmas_check_join",
+                    "auto": true
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡VAMOS!",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Espera, espera!",
+                    "character": {
+                        "sprite": "assets/characters/Samael/nervous.png"
+                    },
+                    "id": "ev6_1_23_0"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Ya me puse nerviosx.",
+                    "id": "ev6_1_23_1"
+                },
+                {
+                    "speaker": "",
+                    "text": "¿De qué?",
+                    "id": "ev6_1_23_2"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¿Y si están cansados y quieren quedarse ahí abajo?",
+                    "id": "ev6_1_23_3"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "No sé ni cómo decirles que me acompañen.",
+                    "id": "ev6_1_23_4"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¿Y si lo que hice les parece poquito?",
+                    "character": {
+                        "sprite": "assets/characters/Samael/worried.png"
+                    },
+                    "id": "ev6_1_23_5"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¿Qué les digo cuando me pregunten qué está pasando?",
+                    "id": "winter_christmas_courage",
+                    "character": {
+                        "sprite": "assets/characters/Samael/nervous.png"
+                    },
+                    "choices": [
+                        {
+                            "text": "Que los quieres y que quieres pasar tiempo con ellos.",
+                            "effects": {
+                                "samaelHappiness": 2
+                            },
+                            "next": "winter_christmas_courage_1"
+                        },
+                        {
+                            "text": "Que preparaste una sorpresa y esperas que les guste.",
+                            "effects": {
+                                "samaelHappiness": 1
+                            },
+                            "next": "winter_christmas_courage_2"
+                        },
+                        {
+                            "text": "Solo pídeles que te acompañen.",
+                            "effects": {
+                                "samaelHappiness": 0
+                            },
+                            "next": "winter_christmas_courage_3"
+                        }
+                    ]
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Ay, cierto. Eso es lo que quería desde que empezamos.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/relieved.png"
+                    },
+                    "id": "winter_christmas_courage_1"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "No tengo que hacer todo un discurso, ¿verdad?",
+                    "id": "ev6_1_23_8"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Voy a intentarlo.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/soft_smile.png"
+                    },
+                    "next": "winter_christmas_courage_join",
+                    "id": "ev6_1_23_9"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Les digo así, ¿no?",
+                    "character": {
+                        "sprite": "assets/characters/Samael/focused.png"
+                    },
+                    "id": "winter_christmas_courage_2"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "“Vengan, les tengo una sorpresa”. Ya.",
+                    "id": "ev6_1_23_11"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Bueno. Ya me siento más tranquilx.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/relieved.png"
+                    },
+                    "next": "winter_christmas_courage_join",
+                    "id": "ev6_1_23_12"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Síí. Eso sí lo puedo decir.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/neutral.png"
+                    },
+                    "id": "winter_christmas_courage_3"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Ya les enseñaré lo demás cuando lleguemos.",
+                    "next": "winter_christmas_courage_join",
+                    "id": "ev6_1_23_14"
+                },
+                {
+                    "speaker": "",
+                    "text": "",
+                    "auto": true,
+                    "id": "winter_christmas_courage_join"
+                },
+                {
+                    "speaker": "",
+                    "text": "Samael respira hondo una vez y toma la caja.",
+                    "id": "ev6_1_23_16"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Operación Navidad.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/determined.png"
+                    },
+                    "id": "ev6_1_23_17"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Ahora sí, ahora sí!",
+                    "id": "ev6_1_23_18"
+                },
+                {
+                    "speaker": "",
+                    "text": "",
+                    "id": "chapter6_scene1_end",
+                    "character": {
+                        "hide": true
+                    },
+                    "hideOverlay": true,
+                    "endScene": true,
+                    "musicFadeOut": true,
+                    "fadeToBlack": true
+                }
+            ]
+        },
+        {
+            "id": "chapter6_scene2",
+            "background": "assets/backgrounds/treehouse_decorated.jpg",
+            "backgroundFallback": "assets/backgrounds/bedroom.jpg",
+            "music": "audio/music/cap1-2.mp3",
+            "dialogue": [
+                {
+                    "speaker": "",
+                    "text": "Al caer la noche, las luces de la casa del árbol se reflejan en la ventana."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Ay... sí quedó bien bonito.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/dreamy.png",
+                        "position": "right"
+                    },
+                    "textBy": {
+                        "variable": "treeStyle",
+                        "cases": {
+                            "warm": "Mira las luces cálidas. Parece una estrella enorme.",
+                            "stars": "Las estrellas de papel quedaron justo como imaginábamos.",
+                            "simple": "Sencillo, calentito y cómodo. Como dijimos."
+                        },
+                        "default": "Quedó mejor de lo que imaginaba."
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Voy por ellos. ¡Espérame!",
+                    "character": {
+                        "sprite": "assets/characters/Samael/shock.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "",
+                    "text": "Samael desaparece por un momento.",
+                    "character": {
+                        "hide": true
+                    }
+                },
+                {
+                    "speaker": "",
+                    "text": "Se escuchan voces acercándose."
+                },
+                {
+                    "speaker": "Alejandro",
+                    "text": "A ver, peque, ¿ya podemos subir? ¿Corrió a sus arañas o siguen ahí?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡PAPÁ!",
+                    "character": {
+                        "sprite": "assets/characters/Samael/angry.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Sam",
+                    "text": "¿Samael? ¡AY, QUÉ LINDO! ¿Tú hiciste esto?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "...Sí. Bueno, con un poquito de ayuda.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "",
+                    "text": "Se hace a un lado para mostrar el pastel y las decoraciones."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Es que siempre hacen todo ustedes."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Y quería que hoy se sentaran, comieran y ya. Yo me encargo."
+                },
+                {
+                    "speaker": "",
+                    "text": "Alejandro se queda mirando por unos segundos la decoración de las ventanas.",
+                    "id": "ev6_2_11_0"
+                },
+                {
+                    "speaker": "Alejandro",
+                    "text": "¡No manches! ¿Esa es la estrella que hicimos?",
+                    "id": "ev6_2_11_1"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Sí!",
+                    "character": {
+                        "sprite": "assets/characters/Samael/excited.png"
+                    },
+                    "id": "ev6_2_11_2"
+                },
+                {
+                    "speaker": "Sam",
+                    "text": "Yo juré que se nos había perdido.",
+                    "id": "ev6_2_11_3"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Estaba hasta el fondo de una caja. No la pude enderezar.",
+                    "id": "ev6_2_11_4"
+                },
+                {
+                    "speaker": "Alejandro",
+                    "text": "Ah, déjala así. ¡Nos costó un buen hacerla!",
+                    "id": "ev6_2_11_5"
+                },
+                {
+                    "speaker": "Sam",
+                    "text": "Jann, te dije que estaba chueca y tú dijiste que así era la estrella.",
+                    "id": "ev6_2_11_6"
+                },
+                {
+                    "speaker": "Alejandro",
+                    "text": "¡ES QUE ASÍ ERA!",
+                    "id": "ev6_2_11_7"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "JAJAJA, mi envoltorio quedó igual.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/laughing.png"
+                    },
+                    "id": "ev6_2_11_8"
+                },
+                {
+                    "speaker": "",
+                    "text": "Durante un segundo, las risas llenan la pequeña casa del árbol.",
+                    "id": "ev6_2_11_9"
+                },
+                {
+                    "speaker": "Sam",
+                    "text": "Ay, guarda esa, no la vayas a tirar.",
+                    "id": "ev6_2_11_10"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Se queda aquí.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/soft_smile.png"
+                    },
+                    "id": "ev6_2_11_11"
+                },
+                {
+                    "speaker": "Alejandro",
+                    "text": "Ven, ven. Dame un abrazo, peque."
+                },
+                {
+                    "speaker": "Sam",
+                    "text": "Gracias, mi amor. Qué bonito lo hiciste."
+                },
+                {
+                    "speaker": "",
+                    "text": "Samael les entrega la caja.",
+                    "overlayImage": "assets/icons/memory_box.png"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Hay una cosa para cada uno! A ver...",
+                    "textBy": {
+                        "variable": "giftStyle",
+                        "cases": {
+                            "letters": "Escribí cartas y les hice dibujos.",
+                            "photos": "Son fotos de momentos que no quiero olvidar. También hay cartas.",
+                            "mixed": "Es un poco de todo. De nosotros."
+                        },
+                        "default": "Son recuerdos de nosotros. Y unas cartas."
+                    }
+                },
+                {
+                    "speaker": "Alejandro",
+                    "text": "¿Puedo abrir la carta ya?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡NO! Bueno, sí, pero si lloran me voy a esconder.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/shock.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Sam",
+                    "text": "Ay, mi niño..."
+                },
+                {
+                    "speaker": "",
+                    "text": "Alejandro abre su carta. Sam abre la suya.",
+                    "id": "ev6_2_18_0"
+                },
+                {
+                    "speaker": "Alejandro",
+                    "text": "¿“Algún día vas a ganar”? ¡Oye!",
+                    "id": "ev6_2_18_1"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "JAJAJA, sigue practicando, pa.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/smug.png"
+                    },
+                    "id": "ev6_2_18_2"
+                },
+                {
+                    "speaker": "Alejandro",
+                    "text": "Al rato jugamos a ver si muy muy.",
+                    "id": "ev6_2_18_3"
+                },
+                {
+                    "speaker": "Sam",
+                    "text": "Mira lo que me escribió.",
+                    "id": "ev6_2_18_4"
+                },
+                {
+                    "speaker": "",
+                    "text": "Sam muestra con cuidado un pequeño dibujo en el papel.",
+                    "id": "ev6_2_18_5"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Ya, ya, ya, no las lean en voz alta.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/embarrassed.png"
+                    },
+                    "id": "ev6_2_18_6"
+                },
+                {
+                    "speaker": "Sam",
+                    "text": "Esta me la quedo. Va a ir en nuestra cajita.",
+                    "id": "ev6_2_18_7"
+                },
+                {
+                    "speaker": "Alejandro",
+                    "text": "Mete la mía también, porfa.",
+                    "id": "ev6_2_18_8"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¿De verdad?",
+                    "character": {
+                        "sprite": "assets/characters/Samael/shock.png"
+                    },
+                    "id": "ev6_2_18_9"
+                },
+                {
+                    "speaker": "Alejandro",
+                    "text": "¿Cómo crees que voy a tirar esto?",
+                    "id": "ev6_2_18_10"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Me dio pena escribirlas.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/soft_smile.png"
+                    },
+                    "id": "ev6_2_18_11"
+                },
+                {
+                    "speaker": "Sam",
+                    "text": "Ay, no te dé pena, amor. Ven acá.",
+                    "id": "ev6_2_18_12"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "...",
+                    "character": {
+                        "sprite": "assets/characters/Samael/relieved.png"
+                    },
+                    "id": "ev6_2_18_13"
+                },
+                {
+                    "speaker": "",
+                    "text": "Samael mira hacia donde está la pantalla, como si quisiera asegurarse de que lo has escuchado.",
+                    "id": "ev6_2_18_14"
+                },
+                {
+                    "speaker": "",
+                    "text": "Escuchas un “ay, te quiero mucho” entre risas. Después, un largo silencio.",
+                    "character": {
+                        "hide": true
+                    },
+                    "hideOverlay": true
+                },
+                {
+                    "speaker": "",
+                    "text": "Solo están las lucecitas de la casa del árbol y sus voces al otro lado."
+                },
+                {
+                    "speaker": "",
+                    "text": "Por un instante, casi se te olvida el año que marca el calendario."
+                },
+                {
+                    "speaker": "",
+                    "text": "Esa Navidad todavía no llega para ti."
+                },
+                {
+                    "speaker": "",
+                    "text": "Pero resulta fácil imaginársela.",
+                    "hideOverlay": true
+                },
+                {
+                    "speaker": "Alejandro",
+                    "text": "¿Bueno? ¿Y el tres leches cuándo?",
+                    "id": "ev6_2_23_0"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡A VER! Yo corto.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/smug.png"
+                    },
+                    "id": "ev6_2_23_1"
+                },
+                {
+                    "speaker": "Sam",
+                    "text": "¿Lo partimos en tres?",
+                    "id": "ev6_2_23_2"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Tres...",
+                    "character": {
+                        "sprite": "assets/characters/Samael/confused.png"
+                    },
+                    "id": "ev6_2_23_3"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Sí. Tres.",
+                    "id": "ev6_2_23_4"
+                },
+                {
+                    "speaker": "",
+                    "text": "Samael mira el pastel, parece que iba a decir algo y se detiene.",
+                    "id": "ev6_2_23_5"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Dejen un pedacito para mañana, ¿sí?",
+                    "character": {
+                        "sprite": "assets/characters/Samael/soft_smile.png"
+                    },
+                    "id": "ev6_2_23_6"
+                },
+                {
+                    "speaker": "Alejandro",
+                    "text": "A ver si tú no te lo acabas antes.",
+                    "id": "ev6_2_23_7"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡NO SOY YO!",
+                    "character": {
+                        "sprite": "assets/characters/Samael/pout.png"
+                    },
+                    "id": "ev6_2_23_8"
+                },
+                {
+                    "speaker": "Sam",
+                    "text": "JAJA, lo guardamos, ya.",
+                    "id": "ev6_2_23_9"
+                },
+                {
+                    "speaker": "",
+                    "text": "Se escuchan platos, cucharitas y un «¡qué rico!». El pastel ya casi se acaba.",
+                    "id": "ev6_2_23_10"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Feliz Navidad!",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Alejandro",
+                    "text": "Feliz Navidad, Samael."
+                },
+                {
+                    "speaker": "Sam",
+                    "text": "Feliz Navidad, mis amores."
+                },
+                {
+                    "speaker": "",
+                    "text": "La noche continúa entre risas. Nadie tiene prisa."
+                },
+                {
+                    "speaker": "",
+                    "text": "",
+                    "id": "chapter6_scene2_end",
+                    "character": {
+                        "hide": true
+                    },
+                    "hideOverlay": true,
+                    "endScene": true,
+                    "musicFadeOut": true,
+                    "fadeToBlack": true
+                }
+            ]
+        },
+        {
+            "id": "chapter6_scene3",
+            "background": "assets/backgrounds/bedroom.jpg",
+            "backgroundFallback": "assets/backgrounds/bedroom.jpg",
+            "music": "audio/music/cap1.mp3",
+            "dialogue": [
+                {
+                    "speaker": "",
+                    "text": "Mucho más tarde, Samael vuelve a sentarse frente a su computadora."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Ay, no puedo más. Comí demasiado.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Papá repitió pastel. Dos veces."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Mamá dobló la carta, la metió otra vez a su sobre y dijo que la iba a guardar."
+                },
+                {
+                    "speaker": "",
+                    "text": "Entonces lo conseguiste."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Lo hicimos los dos, ¿eh?",
+                    "character": {
+                        "sprite": "assets/characters/Samael/dreamy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Aunque ellos no sepan que tú ayudaste."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Papá me dijo que algo sospechaba desde que no lo dejé entrar a la cocina.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/laughing.png"
+                    },
+                    "id": "ev6_3_6_0"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Pero pensó que estaba haciendo cualquier otra cosa.",
+                    "id": "ev6_3_6_1"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "La casa del árbol sí fue sorpresa completa.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/excited.png"
+                    },
+                    "id": "ev6_3_6_2"
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Y tu mamá?",
+                    "id": "ev6_3_6_3"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Casi me aplasta con el abrazo! JAJA.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/soft_smile.png"
+                    },
+                    "id": "ev6_3_6_4"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Me dijo que ni siquiera hacía falta preparar tanto.",
+                    "id": "ev6_3_6_5"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Que le gustó que me hubiera acordado de los dos.",
+                    "id": "ev6_3_6_6"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Y creo que ya entendí lo que me decías.",
+                    "id": "ev6_3_6_7"
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Te divertiste?",
+                    "id": "ev6_3_6_8"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Sííí, muchísimo.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/relieved.png"
+                    },
+                    "id": "ev6_3_6_9"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Y ahora tenemos otra cosa para guardar en las cajas.",
+                    "id": "ev6_3_6_10"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Quiero guardar esto también. Lo de hablar contigo.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/nervous.png"
+                    },
+                    "id": "ev6_3_6_11"
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Puedes?",
+                    "id": "ev6_3_6_12"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "No sé cómo. La conexión está toda rara.",
+                    "id": "ev6_3_6_13"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Igual voy a escribir las cosas que me acuerde.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/soft_smile.png"
+                    },
+                    "id": "ev6_3_6_14"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Hay una cosa más."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¿Has visto que se ha cortado más veces?",
+                    "character": {
+                        "sprite": "assets/characters/Samael/pensative.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Siento que ya no me va a dejar conectarme después de hoy."
+                },
+                {
+                    "speaker": "",
+                    "text": "Samael…"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "No pasa nada... bueno, sí. Sí me da miedo."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Pero no quiero que lo último que hagamos sea preocuparnos."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Espera, tengo alggo aquí."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Es la tercera carta.",
+                    "overlayImage": "assets/icons/letter.png"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Es para ti."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Para ti de ahorita. No para mamá de mi tiempo."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¿Quieres leerla?",
+                    "id": "christmas_letter",
+                    "choices": [
+                        {
+                            "text": "Sí. Gracias por escribirla para mí.",
+                            "effects": {
+                                "samaelHappiness": 2
+                            },
+                            "next": "christmas_letter_1"
+                        },
+                        {
+                            "text": "Sí. Me la guardaré como un recuerdo.",
+                            "effects": {
+                                "samaelHappiness": 2
+                            },
+                            "next": "christmas_letter_2"
+                        },
+                        {
+                            "text": "No sé si estoy preparadx, pero gracias.",
+                            "effects": {
+                                "samaelHappiness": 0
+                            },
+                            "next": "christmas_letter_3"
+                        }
+                    ]
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Toma. Ay, me dio pena de repente.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/dreamy.png",
+                        "position": "right"
+                    },
+                    "id": "christmas_letter_1",
+                    "next": "christmas_letter_join"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Qué bonito que te la quieras quedar.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    },
+                    "id": "christmas_letter_2",
+                    "next": "christmas_letter_join"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Está bien.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/neutral.png",
+                        "position": "right"
+                    },
+                    "id": "christmas_letter_3"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Está bien. Puedes leerla cuando tengas ganas.",
+                    "next": "christmas_letter_join"
+                },
+                {
+                    "speaker": "",
+                    "text": "",
+                    "id": "christmas_letter_join",
+                    "auto": true
+                },
+                {
+                    "speaker": "",
+                    "text": "La carta dice:"
+                },
+                {
+                    "speaker": "",
+                    "text": "“Hola. Soy Samael. A lo mejor cuando leas esto ya no podamos hablar. Espero que hoy hayas comido rico y estés un poquito mejor que ayer.”"
+                },
+                {
+                    "speaker": "",
+                    "text": "“Gracias por estar conmigo estos días. Me la pasé bien hasta cuando el pastel casi parecía un desastre. Me voy a acordar de ti.”"
+                },
+                {
+                    "speaker": "",
+                    "text": "“Feliz Navidad. Te quiero, Samael.”",
+                    "hideOverlay": true
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Oye, ¿te puedes quedar tantito más?",
+                    "character": {
+                        "sprite": "assets/characters/Samael/neutral.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "",
+                    "text": "",
+                    "id": "chapter6_scene3_end",
+                    "character": {
+                        "hide": true
+                    },
+                    "hideOverlay": true,
+                    "endScene": true,
+                    "musicFadeOut": true,
+                    "fadeToBlack": true
+                }
+            ]
+        }
+    ]
+}

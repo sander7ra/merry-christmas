@@ -1,0 +1,11 @@
+EXPRESIONES PENDIENTES (OPCIONALES)
+Las 17 expresiones de Gacha Life ya están integradas.
+Añade estas solo si quieres que el juego use su pose exacta en vez del sustituto:
+blushing.png    Rubor intenso                  (dreamy.png)
+pout.png        Puchero                        (angry.png)
+relieved.png    Alivio                         (happy.png)
+soft_smile.png  Sonrisa tierna                 (dreamy.png)
+worried.png     Preocupación                   (pensative.png)
+
+PNG transparente, lienzo de 448 x 576 px, pies alineados aproximadamente
+a la fila 559, escala corporal igual a las poses existentes.

@@ -1,0 +1,1045 @@
+{
+    "chapter": 2,
+    "title": "Un poquito de azúcar",
+    "scenes": [
+        {
+            "id": "chapter2_scene1",
+            "background": "assets/backgrounds/kitchen.jpg",
+            "backgroundFallback": "assets/backgrounds/bedroom.jpg",
+            "music": "audio/music/cap1-2.mp3",
+            "dialogue": [
+                {
+                    "speaker": "",
+                    "text": "La imagen cambia. Hay un tazón, un recetario y varias cosas ya sacadas sobre la mesa de la cocina."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Buenos días! Bienvenidx a la pastelería Samael.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Desde cuándo tu cocina es una pastelería?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Desde hoy. Cero personas intoxicadas, eh."
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Y ya ha comido alguien ahí?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "...",
+                    "character": {
+                        "sprite": "assets/characters/Samael/pensative.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Eso no viene al caso."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Mis padres salieron un rato. A ver qué adelantamos antes de que vuelvan."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Encontré esto en un cajón.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    },
+                    "overlayImage": "assets/icons/recipe.png",
+                    "overlayFallback": "assets/icons/book.png"
+                },
+                {
+                    "speaker": "",
+                    "text": "Es un recetario. Entre las páginas hay pequeñas manchas y comentarios escritos a mano."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Es de papá. Mira, puso “NO ponerle tanto azúcar”. ¡Lo escribió tres veces!"
+                },
+                {
+                    "speaker": "",
+                    "text": "Parece que alguien no le hizo caso."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Y acá mamá le dibujó una carita toda triste donde dice “quemado”."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "JAJA, me imagino lo que pasó."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Mira, aquí hay un papelito doblado.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/focused.png"
+                    },
+                    "id": "ev2_1_13_0"
+                },
+                {
+                    "speaker": "",
+                    "text": "En el borde, escrito con tinta azul, se lee: \"La primera vez que cocinamos juntxs\".",
+                    "id": "ev2_1_13_1"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¿Ves la fecha? Fue hace un montón.",
+                    "id": "ev2_1_13_2"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Mi papá no tira NADA.",
+                    "id": "ev2_1_13_3"
+                },
+                {
+                    "speaker": "",
+                    "text": "Tal vez les gusta tener recuerdos de lo que hacían juntos.",
+                    "id": "ev2_1_13_4"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Dice que luego se le olvida qué hicieron en qué año y por eso guarda los papelitos.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/soft_smile.png"
+                    },
+                    "id": "ev2_1_13_5"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Me gusta encontrar estas cosas, aunque algunas no entiendo ni qué son.",
+                    "id": "ev2_1_13_6"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Ay! Podemos poner una nota de hoy también.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/excited.png"
+                    },
+                    "id": "ev2_1_13_7"
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Qué dirá?",
+                    "id": "ev2_1_13_8"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "La primera vez que hice un pastel secreto.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/focused.png"
+                    },
+                    "id": "ev2_1_13_9"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Firmado: el mejor pastelero de esta cocina.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/smug.png"
+                    },
+                    "id": "ev2_1_13_10"
+                },
+                {
+                    "speaker": "",
+                    "text": "Todavía no has hecho el pastel.",
+                    "id": "ev2_1_13_11"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Déjame sentirme importante tantito.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/pout.png"
+                    },
+                    "id": "ev2_1_13_12"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Tres leches! Hace mucho que no comemos. Bueno, quiero hacerlo para los dos.",
+                    "hideOverlay": true
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¿Cómo lo decoramos?",
+                    "id": "cake_flavor",
+                    "choices": [
+                        {
+                            "text": "Crema batida, con poquito azúcar.",
+                            "effects": {
+                                "samaelHappiness": 2
+                            },
+                            "next": "cake_flavor_1",
+                            "set": {
+                                "cakeStyle": "cream"
+                            }
+                        },
+                        {
+                            "text": "Una estrella de crema encima.",
+                            "effects": {
+                                "samaelHappiness": 1
+                            },
+                            "next": "cake_flavor_2",
+                            "set": {
+                                "cakeStyle": "star"
+                            }
+                        },
+                        {
+                            "text": "Solo una capa de crema, sencillo.",
+                            "effects": {
+                                "samaelHappiness": 0
+                            },
+                            "next": "cake_flavor_3",
+                            "set": {
+                                "cakeStyle": "simple"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡A papá le va a gustar! Nada empalagoso.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    },
+                    "id": "cake_flavor_1"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Y podemos decorarlo bonito para mamá.",
+                    "next": "cake_flavor_join"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡SÍ! Una estrellita arriba.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/dreamy.png",
+                        "position": "right"
+                    },
+                    "id": "cake_flavor_2"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Voy a dibujarla con la crema... si me sale.",
+                    "next": "cake_flavor_join"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Vale, más fácil.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/neutral.png",
+                        "position": "right"
+                    },
+                    "id": "cake_flavor_3"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Mientras sepa rico, da igual.",
+                    "next": "cake_flavor_join"
+                },
+                {
+                    "speaker": "",
+                    "text": "",
+                    "id": "cake_flavor_join",
+                    "auto": true
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Cuando vuelva papá le voy a pedir ayuda con el horno.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/neutral.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Y la sorpresa?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Le digo que quiero aprender a hornear. No necesita saber para quién va a ser."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Uy, qué bien se me da mentir.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "",
+                    "text": "",
+                    "id": "chapter2_scene1_end",
+                    "character": {
+                        "hide": true
+                    },
+                    "hideOverlay": true,
+                    "endScene": true,
+                    "musicFadeOut": true,
+                    "fadeToBlack": true
+                }
+            ]
+        },
+        {
+            "id": "chapter2_scene2",
+            "background": "assets/backgrounds/kitchen.jpg",
+            "backgroundFallback": "assets/backgrounds/bedroom.jpg",
+            "music": "audio/music/cap1-2.mp3",
+            "dialogue": [
+                {
+                    "speaker": "",
+                    "text": "Un rato después, todo está sobre la mesa. Samael ha abierto la bolsa de harina y ya tiene el recetario manchado."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "A ver... aquí dice “mezclar hasta integrar”.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/pensative.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¿Integrar? ¿Que se hagan amiguitos?"
+                },
+                {
+                    "speaker": "",
+                    "text": "Que no tenga grumos, Samael."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Ahhh. Bueno, eso sí sé hacerlo."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Mira, es solo darle una vuelta y—",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "",
+                    "text": "Una nube blanca se levanta de golpe."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "...",
+                    "character": {
+                        "sprite": "assets/characters/Samael/shock.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "No."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "No pasó nada."
+                },
+                {
+                    "speaker": "",
+                    "text": "Tienes harina hasta en el cabello."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Es nieve! Aquí ha llegado el invierno."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Oye, ¿no me quedó harina en la cara?",
+                    "character": {
+                        "sprite": "assets/characters/Samael/embarrassed.png"
+                    },
+                    "id": "ev2_2_11_0"
+                },
+                {
+                    "speaker": "",
+                    "text": "En la mejilla izquierda.",
+                    "id": "ev2_2_11_1"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¿Aquí?",
+                    "id": "ev2_2_11_2"
+                },
+                {
+                    "speaker": "",
+                    "text": "Un poco más arriba.",
+                    "id": "ev2_2_11_3"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¿Y ahora?",
+                    "character": {
+                        "sprite": "assets/characters/Samael/confused.png"
+                    },
+                    "id": "ev2_2_11_4"
+                },
+                {
+                    "speaker": "",
+                    "text": "Ahora parece un bigote.",
+                    "id": "ev2_2_11_5"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Mira! Soy todo un señor.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/laughing.png"
+                    },
+                    "id": "ev2_2_11_6"
+                },
+                {
+                    "speaker": "",
+                    "text": "Samael inclina la cabeza y adopta una voz exageradamente seria.",
+                    "id": "ev2_2_11_7"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Buenas tardes, joven. ¿Qué pastel desea llevarse hoy?",
+                    "character": {
+                        "sprite": "assets/characters/Samael/smug.png"
+                    },
+                    "id": "ev2_2_11_8"
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Desde cuándo hablas así?",
+                    "id": "ev2_2_11_9"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Es mi voz de señor elegante.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/excited.png"
+                    },
+                    "id": "ev2_2_11_10"
+                },
+                {
+                    "speaker": "",
+                    "text": "Pues tu pastelería no pasa la inspección.",
+                    "id": "ev2_2_11_11"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "JAJAJA, ya, ya. Déjame limpiarme.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/laughing.png"
+                    },
+                    "id": "ev2_2_11_12"
+                },
+                {
+                    "speaker": "",
+                    "text": "Samael."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Está bien. Fue un accidente.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/pensative.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Ay, sí pensé que me iba a salir a la primera."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Es que... quería que esta vez ellos no tuvieran que venir a arreglarme todo."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Luego siento que les doy más cosas que hacer.",
+                    "id": "cake_mess",
+                    "choices": [
+                        {
+                            "text": "Tranqui, no tiene que salir perfecto. Hazlo a tu ritmo.",
+                            "effects": {
+                                "samaelHappiness": 3
+                            },
+                            "next": "cake_mess_1"
+                        },
+                        {
+                            "text": "JAJA, la harina en tu pelo se ve graciosa.",
+                            "effects": {
+                                "samaelHappiness": 1
+                            },
+                            "next": "cake_mess_2"
+                        },
+                        {
+                            "text": "Concéntrate tantito, que todavía falta mucho.",
+                            "effects": {
+                                "samaelHappiness": -2
+                            },
+                            "next": "cake_mess_3"
+                        }
+                    ]
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "...",
+                    "character": {
+                        "sprite": "assets/characters/Samael/neutral.png",
+                        "position": "right"
+                    },
+                    "id": "cake_mess_1"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Papá también me dice eso."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Dice que no tengo que hacer algo para que me quiera, porque ya me quiere."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Gracias. Se me olvida a veces.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    },
+                    "next": "cake_mess_join"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Oye!",
+                    "character": {
+                        "sprite": "assets/characters/Samael/angry.png",
+                        "position": "right"
+                    },
+                    "id": "cake_mess_2"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "..."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Bueno, sí. Un poquito.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Voy a acabar pareciendo galleta con patas!",
+                    "next": "cake_mess_join"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Ah… sí.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/neutral.png",
+                        "position": "right"
+                    },
+                    "id": "cake_mess_3"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Perdón. Voy a hacerlo bien."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "No quería que te aburrieras.",
+                    "next": "cake_mess_join"
+                },
+                {
+                    "speaker": "",
+                    "text": "",
+                    "id": "cake_mess_join",
+                    "auto": true
+                },
+                {
+                    "speaker": "",
+                    "text": "Samael limpia la mesa y vuelve a mirar el recetario."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Por cierto… tú siempre haces eso cuando algo sale mal.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/pensative.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Eso qué?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Que buscas cómo arreglar las cosas aunque ya tengas sueño."
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Cómo sabes eso?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "...",
+                    "character": {
+                        "sprite": "assets/characters/Samael/shock.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Ehhh... intuición. Tengo mucha."
+                },
+                {
+                    "speaker": "",
+                    "text": "Claro."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡MIRA, YA NO TIENE GRUMOS! Vamos a seguir.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Espera, voy a escribir cuánto le pusimos de todo.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/focused.png"
+                    },
+                    "id": "ev2_2_37_0"
+                },
+                {
+                    "speaker": "",
+                    "text": "Samael abre su libreta y mira la página en blanco.",
+                    "id": "ev2_2_37_1"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "En primaria me daba un coraje enorme sacar un ejercicio mal.",
+                    "id": "ev2_2_37_2"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Doblaba las hojas y las escondía en mi mochila, para que no las vieran.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/worried.png"
+                    },
+                    "id": "ev2_2_37_3"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Una vez papá encontró una. Yo juraba que me iba a regañar.",
+                    "id": "ev2_2_37_4"
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Qué hizo?",
+                    "id": "ev2_2_37_5"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Se sentó a mi lado y me dijo: “A ver, ¿en qué te atoraste?”.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/soft_smile.png"
+                    },
+                    "id": "ev2_2_37_6"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Y ya luego hasta le enseñaba las que me salían mal. Se me quitó un poquito la pena.",
+                    "id": "ev2_2_37_7"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¿Pongo también lo que hice mal aquí?",
+                    "id": "winter_cake_notes",
+                    "character": {
+                        "sprite": "assets/characters/Samael/nervous.png"
+                    },
+                    "choices": [
+                        {
+                            "text": "Sí. Así recordarás cuánto aprendiste.",
+                            "effects": {
+                                "samaelHappiness": 2
+                            },
+                            "next": "winter_cake_notes_1"
+                        },
+                        {
+                            "text": "Anota lo que quieras recordar.",
+                            "effects": {
+                                "samaelHappiness": 1
+                            },
+                            "next": "winter_cake_notes_2"
+                        },
+                        {
+                            "text": "Con la receta correcta es suficiente.",
+                            "effects": {
+                                "samaelHappiness": 0
+                            },
+                            "next": "winter_cake_notes_3"
+                        }
+                    ]
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Tienes razón. Voy a ponerles una estrellita.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/relieved.png"
+                    },
+                    "id": "winter_cake_notes_1"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Una estrellita por cada intento... aunque se caiga toda la harina.",
+                    "id": "ev2_2_37_10"
+                },
+                {
+                    "speaker": "",
+                    "text": "Escribe con letra grande: \"La harina NO debe volar\".",
+                    "next": "winter_cake_notes_join",
+                    "id": "ev2_2_37_11"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Me gusta esa idea.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/focused.png"
+                    },
+                    "id": "winter_cake_notes_2"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Igual no hace falta que mamá se entere del bigote.",
+                    "id": "ev2_2_37_13"
+                },
+                {
+                    "speaker": "",
+                    "text": "Dibuja un pequeño bigote en la esquina de la hoja.",
+                    "next": "winter_cake_notes_join",
+                    "id": "ev2_2_37_14"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Puede ser. Lo importante es acordarme de cómo hacerlo.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/neutral.png"
+                    },
+                    "id": "winter_cake_notes_3"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "La otra vez me va a salir más rápido.",
+                    "next": "winter_cake_notes_join",
+                    "id": "ev2_2_37_16"
+                },
+                {
+                    "speaker": "",
+                    "text": "",
+                    "auto": true,
+                    "id": "winter_cake_notes_join"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Ya, quedó la recetaa con mis notas.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/determined.png"
+                    },
+                    "id": "ev2_2_37_18"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "A ver si luego entiendo lo que escribí.",
+                    "id": "ev2_2_37_19"
+                },
+                {
+                    "speaker": "",
+                    "text": "La hoja tiene una estrella, una mancha blanca y el dibujo de un pastel.",
+                    "id": "ev2_2_37_20"
+                },
+                {
+                    "speaker": "",
+                    "text": "",
+                    "id": "chapter2_scene2_end",
+                    "character": {
+                        "hide": true
+                    },
+                    "hideOverlay": true,
+                    "endScene": true,
+                    "musicFadeOut": true,
+                    "fadeToBlack": true
+                }
+            ]
+        },
+        {
+            "id": "chapter2_scene3",
+            "background": "assets/backgrounds/kitchen.jpg",
+            "backgroundFallback": "assets/backgrounds/bedroom.jpg",
+            "music": "audio/music/cap1-2.mp3",
+            "dialogue": [
+                {
+                    "speaker": "",
+                    "text": "Más tarde, papá ayuda con el horno. Dejan que el bizcocho se enfríe, le ponen la mezcla de tres leches y lo dejan reposar."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Es… una forma.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/neutral.png",
+                        "position": "right"
+                    },
+                    "overlayImage": "assets/icons/cake.png"
+                },
+                {
+                    "speaker": "",
+                    "text": "Una forma bastante redonda."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Ey! Por lo menos parece un pastel.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Está medio chuequito por aquí..."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¿Tú crees que sí les guste?",
+                    "hideOverlay": true,
+                    "id": "cake_result",
+                    "choices": [
+                        {
+                            "text": "Seguro. Lo hiciste pensando en ellos.",
+                            "effects": {
+                                "samaelHappiness": 2
+                            },
+                            "next": "cake_result_1"
+                        },
+                        {
+                            "text": "Podemos mejorar la decoración.",
+                            "effects": {
+                                "samaelHappiness": 1
+                            },
+                            "next": "cake_result_2"
+                        },
+                        {
+                            "text": "Hay que practicar más.",
+                            "effects": {
+                                "samaelHappiness": 0
+                            },
+                            "next": "cake_result_3"
+                        }
+                    ]
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Va, no voy a tirar la receta.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    },
+                    "id": "cake_result_1"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Para Nochebuena me va a salir mejor, ya verás.",
+                    "next": "cake_result_join"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Tiene sentido.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/pensative.png",
+                        "position": "right"
+                    },
+                    "id": "cake_result_2"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Con un poquito de crema se puede disimular este lado. ¿No?",
+                    "next": "cake_result_join"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Sí.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/neutral.png",
+                        "position": "right"
+                    },
+                    "id": "cake_result_3"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Bueno, practicaré otro ratito si me da tiempo.",
+                    "next": "cake_result_join"
+                },
+                {
+                    "speaker": "",
+                    "text": "",
+                    "id": "cake_result_join",
+                    "auto": true
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Ay, tú ni lo puedes probar. Yo pruebo por ti.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/excited.png"
+                    },
+                    "id": "ev2_3_12_0"
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Y me vas a decir a qué sabe?",
+                    "id": "ev2_3_12_1"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Obviamente! Es el servicio completo.",
+                    "id": "ev2_3_12_2"
+                },
+                {
+                    "speaker": "",
+                    "text": "Samael toma una cucharadita. Se queda en silencio mientras mastica.",
+                    "id": "ev2_3_12_3"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Mmm... a leche. Y está suavecísimo. Espera... ¡SÍ SABE A TRES LECHES!",
+                    "character": {
+                        "sprite": "assets/characters/Samael/focused.png"
+                    },
+                    "id": "ev2_3_12_4"
+                },
+                {
+                    "speaker": "",
+                    "text": "Vaya, menos mal.",
+                    "id": "ev2_3_12_5"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Te juro que pensé que iba a saber a puro huevo!",
+                    "character": {
+                        "sprite": "assets/characters/Samael/laughing.png"
+                    },
+                    "id": "ev2_3_12_6"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Qué lástima que no puedas comerte un pedacito.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/soft_smile.png"
+                    },
+                    "id": "ev2_3_12_7"
+                },
+                {
+                    "speaker": "",
+                    "text": "Me conformaré con la descripción.",
+                    "id": "ev2_3_12_8"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Igual en algún momento sí puedes.",
+                    "id": "ev2_3_12_9"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Digo... si inventan algo para pasarte comida por la pantalla.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/nervous.png"
+                    },
+                    "id": "ev2_3_12_10"
+                },
+                {
+                    "speaker": "",
+                    "text": "Estaría bien, la verdad.",
+                    "id": "ev2_3_12_11"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Les voy a mandar una queja a mis dioses.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/smug.png"
+                    },
+                    "id": "ev2_3_12_12"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Voy a guardar las instrucciones.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    },
+                    "overlayImage": "assets/icons/book.png"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Pastel: en progreso."
+                },
+                {
+                    "speaker": "",
+                    "text": "Dibuja una estrellita en la libreta."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Gracias por quedarte, aunque hice un desastre.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/dreamy.png",
+                        "position": "right"
+                    },
+                    "hideOverlay": true
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Me la estoy pasando bien contigo."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Aunque no puedas sujetar un tazón."
+                },
+                {
+                    "speaker": "",
+                    "text": "Eso sí es un problema técnico."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Sip. A ver cómo le hacemos.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/pensative.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Nos vemos prontito."
+                },
+                {
+                    "speaker": "",
+                    "text": "",
+                    "id": "chapter2_scene3_end",
+                    "character": {
+                        "hide": true
+                    },
+                    "hideOverlay": true,
+                    "endScene": true,
+                    "musicFadeOut": true,
+                    "fadeToBlack": true
+                }
+            ],
+            "taskComplete": "cake"
+        }
+    ],
+    "task": "cake"
+}

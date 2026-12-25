@@ -1,0 +1,934 @@
+{
+    "chapter": 4,
+    "title": "Lo que no se puede comprar",
+    "scenes": [
+        {
+            "id": "chapter4_scene1",
+            "background": "assets/backgrounds/desk.jpg",
+            "backgroundFallback": "assets/backgrounds/bedroom.jpg",
+            "music": "audio/music/cap1-2.mp3",
+            "dialogue": [
+                {
+                    "speaker": "Samael",
+                    "text": "Tenemos un problemón.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/shock.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Qué pasó ahora?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Que mis padres dicen que no quieren regalos!"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Les pregunté qué querían y papá dijo que quería dormir."
+                },
+                {
+                    "speaker": "",
+                    "text": "Bueno, eso sí suena a un buen regalo."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "A mamá le pregunté lo mismo. Dijo que quería que estuviéramos bien."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¿Y eso cómo se envuelve? ¿Dónde lo compro?",
+                    "character": {
+                        "sprite": "assets/characters/Samael/pensative.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "",
+                    "text": "No tiene que ser algo comprado. Piensa en algo que les guste de estar juntos."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "...",
+                    "character": {
+                        "sprite": "assets/characters/Samael/neutral.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Algo de nosotros."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Tengo cartulina, lápices, cinta... y un sobre que ya usé para dibujar una flor.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/focused.png"
+                    },
+                    "id": "ev4_1_9_0"
+                },
+                {
+                    "speaker": "",
+                    "text": "Guardaste bastantes cosas.",
+                    "id": "ev4_1_9_1"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Sí. La cinta era de un regalo que me dieron hace años.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/smug.png"
+                    },
+                    "id": "ev4_1_9_2"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Ni sé por qué tengo esa cinta guardada. Ya ves cómo somos aquí.",
+                    "id": "ev4_1_9_3"
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Tú qué regalo recuerdas más?",
+                    "id": "ev4_1_9_4"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Una caja de colores.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/soft_smile.png"
+                    },
+                    "id": "ev4_1_9_5"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Tenía todos los colores que llevaba meses pidiendo.",
+                    "id": "ev4_1_9_6"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Papá se puso a dibujar conmigo. Mamá le fue poniendo nombres a nuestros personajes.",
+                    "id": "ev4_1_9_7"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "El suyo parecía un pollo... creo. Nunca supe qué era.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/laughing.png"
+                    },
+                    "id": "ev4_1_9_8"
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Y el dibujo?",
+                    "id": "ev4_1_9_9"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Lo tengo guardado.",
+                    "id": "ev4_1_9_10"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Y ahora que lo pienso, me acuerdo más de la tarde que de la caja.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/focused.png"
+                    },
+                    "id": "ev4_1_9_11"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Quiero que a ellos les pase algo así.",
+                    "id": "ev4_1_9_12"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Tengo una caja que podemos usar. ¿Qué debería ir dentro?",
+                    "id": "gift_design",
+                    "choices": [
+                        {
+                            "text": "Cartas y dibujos de ustedes tres.",
+                            "effects": {
+                                "samaelHappiness": 2
+                            },
+                            "next": "gift_design_1",
+                            "set": {
+                                "giftStyle": "letters"
+                            }
+                        },
+                        {
+                            "text": "Fotos de recuerdos importantes.",
+                            "effects": {
+                                "samaelHappiness": 2
+                            },
+                            "next": "gift_design_2",
+                            "set": {
+                                "giftStyle": "photos"
+                            }
+                        },
+                        {
+                            "text": "Un poco de todo, sin gastar tanto.",
+                            "effects": {
+                                "samaelHappiness": 1
+                            },
+                            "next": "gift_design_3",
+                            "set": {
+                                "giftStyle": "mixed"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Ay, eso está lindo! Una cajita con recuerdos.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    },
+                    "id": "gift_design_1"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Y puedo hacer un dibujo para cada uno.",
+                    "next": "gift_design_join"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Tenemos muchísimas.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    },
+                    "id": "gift_design_2"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Hasta una donde papá se quedó dormido sentado. Esa va adentro, sí o sí.",
+                    "next": "gift_design_join"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Sí, porque tampoco tengo para gastar muchísimo.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    },
+                    "id": "gift_design_3"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Usamos lo que ya tenemos y ya queda.",
+                    "next": "gift_design_join"
+                },
+                {
+                    "speaker": "",
+                    "text": "",
+                    "id": "gift_design_join",
+                    "auto": true
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Voy a escribir unas cartas. Pero sin ponerme cursi, eh.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/neutral.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Nada cursi?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "...Bueno. Un poquito. Tampoco tanto."
+                },
+                {
+                    "speaker": "",
+                    "text": "",
+                    "id": "chapter4_scene1_end",
+                    "character": {
+                        "hide": true
+                    },
+                    "hideOverlay": true,
+                    "endScene": true,
+                    "musicFadeOut": true,
+                    "fadeToBlack": true
+                }
+            ]
+        },
+        {
+            "id": "chapter4_scene2",
+            "background": "assets/backgrounds/desk.jpg",
+            "backgroundFallback": "assets/backgrounds/bedroom.jpg",
+            "music": "audio/music/cap1-2.mp3",
+            "dialogue": [
+                {
+                    "speaker": "",
+                    "text": "Samael coloca tres hojas sobre el escritorio."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "La primera es para papá.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/neutral.png",
+                        "position": "right"
+                    },
+                    "overlayImage": "assets/icons/letter.png"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Querido papá: gracias por escucharme hasta cuando te cuento cosas que ni yo entiendo."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Y por no enojarte conmigo cuando lloro o las cosas me salen mal."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Aunque sigas diciendo que la próxima partida sí me vas a ganar. JAJA.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "",
+                    "text": "Parece una buena carta."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Todavía no terminé!"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "La segunda es para mamá.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/dreamy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Gracias por aguantarme cuando me emociono y empiezo a hablar de cualquier cosa."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Hasta cuando te despierto para contarte algo que recordé a las doce de la noche."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Y por dejarme ser como soy. En serio, te quiero muchísimo."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¿No suena un poquito raro?",
+                    "character": {
+                        "sprite": "assets/characters/Samael/nervous.png"
+                    },
+                    "id": "ev4_2_10_0"
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Qué cosa?",
+                    "id": "ev4_2_10_1"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Es que se siente raro decirles estas cosas.",
+                    "id": "ev4_2_10_2"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Cuando estamos juntos normalmente hablamos de tonterías.",
+                    "id": "ev4_2_10_3"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Que si alguien se acabó las galletas. Que si dejé el suéter en el piso.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/embarrassed.png"
+                    },
+                    "id": "ev4_2_10_4"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Me da un montón de pena que me vean así, todo sentimental.",
+                    "id": "ev4_2_10_5"
+                },
+                {
+                    "speaker": "",
+                    "text": "A mí me pasa también.",
+                    "id": "ev4_2_10_6"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Quiero que lo tengan para cuando se sientan mal. No sé... así se acuerdan.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/pensative.png"
+                    },
+                    "id": "ev4_2_10_7"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¿Le pongo también un chiste? Es que si no voy a llorar cuando las lean.",
+                    "id": "winter_letters_tone",
+                    "character": {
+                        "sprite": "assets/characters/Samael/embarrassed.png"
+                    },
+                    "choices": [
+                        {
+                            "text": "Sí, que suene a ti. No tiene que ser perfecto.",
+                            "effects": {
+                                "samaelHappiness": 2
+                            },
+                            "next": "winter_letters_tone_1"
+                        },
+                        {
+                            "text": "Puedes combinar algo divertido con algo serio.",
+                            "effects": {
+                                "samaelHappiness": 1
+                            },
+                            "next": "winter_letters_tone_2"
+                        },
+                        {
+                            "text": "Déjala como está, ya es una bonita carta.",
+                            "effects": {
+                                "samaelHappiness": 0
+                            },
+                            "next": "winter_letters_tone_3"
+                        }
+                    ]
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Eso puedo hacerlo!",
+                    "character": {
+                        "sprite": "assets/characters/Samael/relieved.png"
+                    },
+                    "id": "winter_letters_tone_1"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "A papá le dibujaré un control con una nota que diga \"Algún día vas a ganar\".",
+                    "id": "ev4_2_10_10"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Y a mamá una foca con una corona.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/laughing.png"
+                    },
+                    "next": "winter_letters_tone_join",
+                    "id": "ev4_2_10_11"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Sí, un chistecito al lado de lo serio.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/focused.png"
+                    },
+                    "id": "winter_letters_tone_2"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Tengo espacio suficiente!",
+                    "next": "winter_letters_tone_join",
+                    "id": "ev4_2_10_13"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Tienes razón. Ya casi no cabe nada aquí.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/soft_smile.png"
+                    },
+                    "id": "winter_letters_tone_3"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Tal vez el dibujo vaya por fuera.",
+                    "next": "winter_letters_tone_join",
+                    "id": "ev4_2_10_15"
+                },
+                {
+                    "speaker": "",
+                    "text": "",
+                    "auto": true,
+                    "id": "winter_letters_tone_join"
+                },
+                {
+                    "speaker": "",
+                    "text": "Samael vuelve a leer lo que escribió.",
+                    "id": "ev4_2_10_17"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "No lo voy a volver a borrar.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/determined.png"
+                    },
+                    "id": "ev4_2_10_18"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡YA! No la corrijo más. Bueno, esta parte sí.",
+                    "id": "ev4_2_10_19"
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Y la tercera hoja?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "...",
+                    "character": {
+                        "sprite": "assets/characters/Samael/shock.png",
+                        "position": "right"
+                    },
+                    "hideOverlay": true
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Esa no es para ninguno de los dos."
+                },
+                {
+                    "speaker": "",
+                    "text": "Entonces, ¿para quién es?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Para alguien que todavía no conozco... no de esta forma, al menos."
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Todavía?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Bueno… es complicado."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¿Podrías dejar que esa sea un secreto?",
+                    "id": "gift_letter",
+                    "choices": [
+                        {
+                            "text": "Por supuesto. Cuando quieras me lo contarás.",
+                            "effects": {
+                                "samaelHappiness": 3
+                            },
+                            "next": "gift_letter_1"
+                        },
+                        {
+                            "text": "Está bien, pero ahora tengo mucha curiosidad.",
+                            "effects": {
+                                "samaelHappiness": 1
+                            },
+                            "next": "gift_letter_2"
+                        },
+                        {
+                            "text": "Me gustaría saberlo. Me preocupa que me ocultes algo.",
+                            "effects": {
+                                "samaelHappiness": 0
+                            },
+                            "next": "gift_letter_3"
+                        }
+                    ]
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Gracias…",
+                    "character": {
+                        "sprite": "assets/characters/Samael/dreamy.png",
+                        "position": "right"
+                    },
+                    "id": "gift_letter_1"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Espero poder dársela un día.",
+                    "next": "gift_letter_join"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Uy, sí. Eso significa que la sorpresa está funcionando.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    },
+                    "id": "gift_letter_2"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Pero no te voy a decir nada, eh.",
+                    "next": "gift_letter_join"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Lo sé.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/neutral.png",
+                        "position": "right"
+                    },
+                    "id": "gift_letter_3"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "No quería preocuparte. Es solo que... todavía no.",
+                    "next": "gift_letter_join"
+                },
+                {
+                    "speaker": "",
+                    "text": "",
+                    "id": "gift_letter_join",
+                    "auto": true
+                },
+                {
+                    "speaker": "",
+                    "text": "Dobla la tercera carta con cuidado. La guarda aparte."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Ya tenemos el regalito!",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    },
+                    "overlayImage": "assets/icons/memory_box.png"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Me tardé una eternidad haciendo estas cartas."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Pero aunque estén medio chuecas, sí me gustan."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Regalo: listo.",
+                    "hideOverlay": true
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Falta el envoltorio.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/focused.png"
+                    },
+                    "id": "ev4_2_30_0"
+                },
+                {
+                    "speaker": "",
+                    "text": "Samael extiende un pedazo de papel sobre el escritorio.",
+                    "id": "ev4_2_30_1"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¿CÓMO doblan el papel para que no quede así?",
+                    "id": "ev4_2_30_2"
+                },
+                {
+                    "speaker": "",
+                    "text": "Con paciencia.",
+                    "id": "ev4_2_30_3"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Es que ya no tengo.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/pout.png"
+                    },
+                    "id": "ev4_2_30_4"
+                },
+                {
+                    "speaker": "",
+                    "text": "Vuelve a intentarlo.",
+                    "id": "ev4_2_30_5"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "A ver, uno... dos... tres...",
+                    "character": {
+                        "sprite": "assets/characters/Samael/focused.png"
+                    },
+                    "id": "ev4_2_30_6"
+                },
+                {
+                    "speaker": "",
+                    "text": "La caja termina con una esquina doblada al revés.",
+                    "id": "ev4_2_30_7"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "JAJA, les voy a decir que es así a propósito.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/laughing.png"
+                    },
+                    "id": "ev4_2_30_8"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Nadie tiene una caja igual, ¿ves?",
+                    "character": {
+                        "sprite": "assets/characters/Samael/soft_smile.png"
+                    },
+                    "id": "ev4_2_30_9"
+                },
+                {
+                    "speaker": "",
+                    "text": "Suena como una excusa bastante buena.",
+                    "id": "ev4_2_30_10"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Eso. Diseño exclusivo de Samael.",
+                    "id": "ev4_2_30_11"
+                },
+                {
+                    "speaker": "",
+                    "text": "",
+                    "id": "chapter4_scene2_end",
+                    "character": {
+                        "hide": true
+                    },
+                    "hideOverlay": true,
+                    "endScene": true,
+                    "musicFadeOut": true,
+                    "fadeToBlack": true
+                }
+            ],
+            "taskComplete": "gift"
+        },
+        {
+            "id": "chapter4_reveal",
+            "background": "assets/backgrounds/desk.jpg",
+            "backgroundFallback": "assets/backgrounds/bedroom.jpg",
+            "music": "audio/music/cap1.mp3",
+            "dialogue": [
+                {
+                    "speaker": "",
+                    "text": "Samael abre la libreta de Operación Navidad. Los tres preparativos están anotados."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Estamos cada vez más cerca!",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    },
+                    "overlayImage": "assets/icons/book.png"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Mañana solo habrá que unirlo todo."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Voy a anotar lo que nos faalta para mañana.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/excited.png"
+                    },
+                    "id": "ev4_3_2_0"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Uno, que estén en casa. Dos, pedirles que suban conmigo.",
+                    "id": "ev4_3_2_1"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Tercero, NO DEJAR QUE PAPÁ PRUEBE EL PASTEL ANTES DE TIEMPO.",
+                    "id": "ev4_3_2_2"
+                },
+                {
+                    "speaker": "",
+                    "text": "Parece la parte más difícil.",
+                    "id": "ev4_3_2_3"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Tengo una idea para que no se lo coma.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/smug.png"
+                    },
+                    "id": "ev4_3_2_4"
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Cuál?",
+                    "id": "ev4_3_2_5"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Le digo que es parte de un experimento supersecreto.",
+                    "id": "ev4_3_2_6"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Aunque seguro se va a reír y me pedirá un pedacito.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/confused.png"
+                    },
+                    "id": "ev4_3_2_7"
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Y si le dices que hay una sorpresa y ya?",
+                    "id": "ev4_3_2_8"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "...Cierto.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/embarrassed.png"
+                    },
+                    "id": "ev4_3_2_9"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Lo voy a apuntar de todas formas.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/focused.png"
+                    },
+                    "id": "ev4_3_2_10"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Es que ya falta un día, ¿te das cuenta?",
+                    "id": "ev4_3_2_11"
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Qué día es hoy?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Veintitrés.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/neutral.png",
+                        "position": "right"
+                    },
+                    "hideOverlay": true
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Veintitrés de diciembre?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Sí... ¿por?"
+                },
+                {
+                    "speaker": "",
+                    "text": "Detrás de Samael hay un calendario abierto."
+                },
+                {
+                    "speaker": "",
+                    "text": "DICIEMBRE — 2043",
+                    "overlayImage": "assets/icons/calendar_2043.png"
+                },
+                {
+                    "speaker": "",
+                    "text": "..."
+                },
+                {
+                    "speaker": "",
+                    "text": "¿2043?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "...",
+                    "character": {
+                        "sprite": "assets/characters/Samael/shock.png",
+                        "position": "right"
+                    },
+                    "hideOverlay": true
+                },
+                {
+                    "speaker": "",
+                    "text": "Samael."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Ah…"
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Qué año es?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Ah, ese... no. El calendario está mal."
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Por qué dice 2043?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "No, espera. Déjame explicarte."
+                },
+                {
+                    "speaker": "",
+                    "text": "¿El calendario está mal? ¿Y la foto? ¿Cómo sabes tantas cosas de mí?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "No, no... por favor.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/pensative.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Dame un segundo, ¿sí?"
+                },
+                {
+                    "speaker": "",
+                    "text": "Samael busca algo que decir. Esta vez no sonríe."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Ay, no quería que te enteraras así."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Te lo cuento cuando vuelva a conectarme, te lo juro."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Todo, ¿sí? No te voy a mentir otra vez."
+                },
+                {
+                    "speaker": "",
+                    "text": "La imagen empieza a perder nitidez."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¿Hola? ¿Me sigues viendo?",
+                    "character": {
+                        "sprite": "assets/characters/Samael/shock.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡No, espera!"
+                },
+                {
+                    "speaker": "",
+                    "text": "",
+                    "id": "chapter4_reveal_end",
+                    "character": {
+                        "hide": true
+                    },
+                    "hideOverlay": true,
+                    "endScene": true,
+                    "musicFadeOut": true,
+                    "fadeToBlack": true
+                }
+            ],
+            "finalPreparations": true
+        }
+    ],
+    "task": "gift"
+}

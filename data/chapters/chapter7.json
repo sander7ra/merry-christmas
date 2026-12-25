@@ -1,0 +1,849 @@
+{
+    "chapter": 7,
+    "title": "Hasta que nos encontremos",
+    "scenes": [
+        {
+            "id": "chapter7_scene1",
+            "background": "assets/backgrounds/bedroom.jpg",
+            "backgroundFallback": "assets/backgrounds/bedroom.jpg",
+            "music": "audio/music/cap1.mp3",
+            "dialogue": [
+                {
+                    "speaker": "Samael",
+                    "text": "Ay, se está trabando otra vez.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/pensative.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "",
+                    "text": "La imagen parpadea."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¿Sabes qué se me hace raro?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Que estamos a diecisiete años de distancia y llevo días hablando contigo como si nada."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Como si estuvieras en la otra habitación."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Y... ya casi nos toca cerrar esto."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Voy a poner la hora junto a la fecha de hoy.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/focused.png"
+                    },
+                    "id": "ev7_1_5_0"
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Para qué?",
+                    "id": "ev7_1_5_1"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Para que no se me olvide cuándo hablamos.",
+                    "id": "ev7_1_5_2"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Tengo miedo de que luego no me acuerde de todo.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/pensative.png"
+                    },
+                    "id": "ev7_1_5_3"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Aunque hay tonterías que no se me van a olvidar jamás.",
+                    "id": "ev7_1_5_4"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Lo de la harina. Tus caras cuando te hablé de los dioses.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/soft_smile.png"
+                    },
+                    "id": "ev7_1_5_5"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Y lo bien que se sintió que me contestaras.",
+                    "id": "ev7_1_5_6"
+                },
+                {
+                    "speaker": "",
+                    "text": "La pantalla vuelve a parpadear.",
+                    "id": "ev7_1_5_7"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Ay, no creo que nos quede mucho.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/nervous.png"
+                    },
+                    "id": "ev7_1_5_8"
+                },
+                {
+                    "speaker": "",
+                    "text": "",
+                    "id": "ending_selector",
+                    "branch": [
+                        {
+                            "min": 25,
+                            "next": "ending_good"
+                        },
+                        {
+                            "min": 14,
+                            "next": "ending_neutral"
+                        },
+                        {
+                            "next": "ending_sad"
+                        }
+                    ]
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¿Sabes qué? Ya no me siento tan mal por tener que despedirme.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/dreamy.png",
+                        "position": "right"
+                    },
+                    "id": "ending_good"
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Por qué?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Porque alcancé a conocerte antes de tiempo."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Y ya sé cómo eres aunque todavía no me hayas conocido a mí."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Te ríes de algunas cosas igual que mamá. De otras no. Es muy curioso."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Y te quiero mucho, igual."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "No tienes que buscarme, ¿sí?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Ya llegará el día, si es que me toca llegar."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Y si algo cambia... de todos modos quiero que estés bien."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¿Te puedo pedir algo? Nada difícil.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/soft_smile.png"
+                    },
+                    "id": "ev7_1_15_0"
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Qué cosa?",
+                    "id": "ev7_1_15_1"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "La próxima vez que tengas una Navidad linda, disfrútala mucho.",
+                    "id": "ev7_1_15_2"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Aunque sea una Navidad chiquita.",
+                    "id": "ev7_1_15_3"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Que te comas algo que te guste con quien tú quieras.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/dreamy.png"
+                    },
+                    "id": "ev7_1_15_4"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "O que estés descansando sin tener que hacer absolutamente nada.",
+                    "id": "ev7_1_15_5"
+                },
+                {
+                    "speaker": "",
+                    "text": "Haré lo que pueda.",
+                    "id": "ev7_1_15_6"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Sí, con eso.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/relieved.png"
+                    },
+                    "id": "ev7_1_15_7"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Igual que cuando hicimos el pastel. ¿Te acuerdas?",
+                    "id": "ev7_1_15_8"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Estaba todo lleno de harina y tú seguías ahí, JAJA.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/laughing.png"
+                    },
+                    "id": "ev7_1_15_9"
+                },
+                {
+                    "speaker": "",
+                    "text": "Difícil olvidar eso.",
+                    "id": "ev7_1_15_10"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Entonces ya tienes una historia que contar!",
+                    "character": {
+                        "sprite": "assets/characters/Samael/soft_smile.png"
+                    },
+                    "id": "ev7_1_15_11"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Y yo me quedo con la mía.",
+                    "id": "ev7_1_15_12"
+                },
+                {
+                    "speaker": "",
+                    "text": "Gracias, Samael."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "No, gracias a ti.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Y a mis dioses, obviamente!"
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Otra vez?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "JAJA, tenía que decirlo una vez más."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Uy... al rato papá me va a preguntar por qué llevo tanto aquí.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/excited.png"
+                    },
+                    "id": "ev7_1_20_0"
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Puedes hacerlo?",
+                    "id": "ev7_1_20_1"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Voy a fingir que estaba jugando.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/smug.png"
+                    },
+                    "id": "ev7_1_20_2"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "...",
+                    "character": {
+                        "sprite": "assets/characters/Samael/nervous.png"
+                    },
+                    "id": "ev7_1_20_3"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "No sé mentir tan bien como pensaba.",
+                    "id": "ev7_1_20_4"
+                },
+                {
+                    "speaker": "",
+                    "text": "La risa de Samael se mezcla con un pequeño ruido de la conexión.",
+                    "id": "ev7_1_20_5"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Me gustó que hablaras conmigo normal. Antes de saber todo, digo.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/soft_smile.png"
+                    },
+                    "id": "ev7_1_20_6"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "De verdad, me alegra mucho que aparecieras.",
+                    "id": "ev7_1_20_7"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Te amo mucho.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/crying.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Que te vaya muy bonito, ¿sí?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Hasta dentro de diecisiete años."
+                },
+                {
+                    "speaker": "",
+                    "text": "La imagen de Samael se desvanece. La conexión se apaga y todo queda en silencio.",
+                    "character": {
+                        "hide": true
+                    }
+                },
+                {
+                    "speaker": "",
+                    "text": "FINAL BUENO — Hasta dentro de diecisiete años",
+                    "hideOverlay": true,
+                    "ending": "good",
+                    "next": "epilogue"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Ay, no sé ni cómo decir adiós.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/neutral.png",
+                        "position": "right"
+                    },
+                    "id": "ending_neutral"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Creo que no salió exactamente como yo me lo imaginaba."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Tú acabas de conocerme, al final."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Y yo llevo toda mi vida conociéndote."
+                },
+                {
+                    "speaker": "",
+                    "text": "Lo sé."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Me emocioné y te dije cosas sin pensar mucho."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Pero sí me la pasé bien haciendo todo contigo."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Y la Navidad salió bien."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Eso era lo que quería.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Según yo iba a tener listo un speech para despedirme.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/pensative.png"
+                    },
+                    "id": "ev7_1_34_0"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Y ahora ni me acuerdo de lo que quería decir.",
+                    "id": "ev7_1_34_1"
+                },
+                {
+                    "speaker": "",
+                    "text": "Las despedidas no suelen funcionar así.",
+                    "id": "ev7_1_34_2"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Bueno, no pasa nada. Mejor no lo fuerzo.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/soft_smile.png"
+                    },
+                    "id": "ev7_1_34_3"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Voy a guardar la libreta aquí.",
+                    "id": "ev7_1_34_4"
+                },
+                {
+                    "speaker": "",
+                    "text": "La cierra con una mano y pasa suavemente el dedo sobre el título.",
+                    "id": "ev7_1_34_5"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "El otro año la voy a abrir y me voy a acordar de ti ayudándome.",
+                    "id": "ev7_1_34_6"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Aunque todavía tengamos tantas cosas que no entendemos.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/relieved.png"
+                    },
+                    "id": "ev7_1_34_7"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Me quedaré con eso.",
+                    "id": "ev7_1_34_8"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "No te sientas comprometidx conmigo, ¿sí?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Quería que tuvieras este recuerdo y ya."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Quizá algún día podamos reírnos de esto."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Feliz Navidad.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/dreamy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "",
+                    "text": "Samael acomoda la carta en el escritorio. Sonríe un poquito antes de apartarse.",
+                    "character": {
+                        "hide": true
+                    },
+                    "overlayImage": "assets/icons/letter.png"
+                },
+                {
+                    "speaker": "",
+                    "text": "La habitación se queda en silencio."
+                },
+                {
+                    "speaker": "",
+                    "text": "FINAL NEUTRAL — Una Navidad que recordar",
+                    "hideOverlay": true,
+                    "ending": "neutral",
+                    "next": "epilogue"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "He estado pensando en todo esto.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/pensative.png",
+                        "position": "right"
+                    },
+                    "id": "ending_sad"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "A veces pienso que igual no debí conectarme contigo."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "No porque hayas hecho algo malo."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Yo ya sabía cosas de ti y tú ni sabías quién era."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Debí haberte contado desde el principio."
+                },
+                {
+                    "speaker": "",
+                    "text": "Samael…"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "No pasa nada.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/neutral.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "De verdad."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Solo quería conocerte un poquito antes."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Me dio miedo y terminé haciendo todo más raro."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Pero aun así, hicimos una Navidad bonita."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Pero oye. No quiero que te quedes pensando que arruinamos la Navidad.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/sad.png"
+                    },
+                    "id": "ev7_1_52_0"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "No fue así.",
+                    "id": "ev7_1_52_1"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Me dio mucha alegría ver a mis papás ahí arriba.",
+                    "id": "ev7_1_52_2"
+                },
+                {
+                    "speaker": "",
+                    "text": "Samael se frota los ojos y mira la libreta.",
+                    "id": "ev7_1_52_3"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Supongo que no puedo hacer que todo salga como lo planeé.",
+                    "id": "ev7_1_52_4"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Igual nos habría ido mejor sin que te inventara tantas cosas.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/worried.png"
+                    },
+                    "id": "ev7_1_52_5"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Perdón por eso.",
+                    "id": "ev7_1_52_6"
+                },
+                {
+                    "speaker": "",
+                    "text": "Puede ser.",
+                    "id": "ev7_1_52_7"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Voy a bajar con ellos. Seguro me están buscando.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/relieved.png"
+                    },
+                    "id": "ev7_1_52_8"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Todavía es Navidad... creo que voy a estar un rato allá.",
+                    "id": "ev7_1_52_9"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Espero que tengas un ratito bonito tú también.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/soft_smile.png"
+                    },
+                    "id": "ev7_1_52_10"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "No quiero quedarme aquí pensando y pensando."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Creo que voy a cerrar la conexión yo.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/crying.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Que tengas una Navidad bonita, ¿sí?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Y, si algún día nos conocemos, espero que sea con calma."
+                },
+                {
+                    "speaker": "",
+                    "text": "Samael apaga la computadora.",
+                    "character": {
+                        "hide": true
+                    }
+                },
+                {
+                    "speaker": "",
+                    "text": "Durante un instante queda un pequeño mensaje: Feliz Navidad."
+                },
+                {
+                    "speaker": "",
+                    "text": "FINAL TRISTE — Quizá en otra Navidad",
+                    "ending": "sad",
+                    "next": "epilogue"
+                },
+                {
+                    "id": "epilogue",
+                    "speaker": "",
+                    "text": "",
+                    "character": {
+                        "hide": true
+                    },
+                    "hideOverlay": true,
+                    "endScene": true,
+                    "musicFadeOut": true,
+                    "fadeToBlack": true
+                }
+            ]
+        },
+        {
+            "id": "chapter7_star_epilogue",
+            "background": "assets/backgrounds/cielonoche.jpg",
+            "backgroundFallback": "assets/backgrounds/cielonoche.jpg",
+            "music": "audio/music/cap1.mp3",
+            "dialogue": [
+                {
+                    "id": "star_sky",
+                    "speaker": "",
+                    "text": "17 años antes…",
+                    "pauseSkip": true
+                },
+                {
+                    "id": "star_quiet",
+                    "speaker": "",
+                    "text": "La conexión se ha cerrado. Frente a ti, la noche está llena de estrellas."
+                },
+                {
+                    "id": "star_silence",
+                    "speaker": "",
+                    "text": "Por unos segundos, no pasa nada."
+                },
+                {
+                    "id": "star_notice",
+                    "speaker": "",
+                    "text": "Pero una de ellas empieza a brillar más que las demás.",
+                    "starGlow": true,
+                    "pauseSkip": true
+                },
+                {
+                    "id": "star_wonder",
+                    "speaker": "",
+                    "text": "Una lucecita distinta, como si intentara llamar tu atención."
+                },
+                {
+                    "id": "star_voice",
+                    "speaker": "¿?",
+                    "text": "¡ESPERA! ¡NO CIERRES TODAVÍA!"
+                },
+                {
+                    "id": "star_return",
+                    "speaker": "Samael",
+                    "text": "¡Ay, casi me olvido de darte algo!",
+                    "character": {
+                        "sprite": "assets/characters/Samael/excited.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "id": "star_player",
+                    "speaker": "",
+                    "text": "¿Samael? ¿No habías cerrado la conexión?"
+                },
+                {
+                    "id": "star_explain",
+                    "speaker": "Samael",
+                    "text": "Sí, sí, ya sé. Es que... ¡me faltó esto!",
+                    "character": {
+                        "sprite": "assets/characters/Samael/smug.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "id": "star_lastgift",
+                    "speaker": "Samael",
+                    "text": "Te tengo una última cosita.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/dreamy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "id": "star_from_dad",
+                    "speaker": "Samael",
+                    "text": "No la hice yo, eh. Papá me la dio para que te la entregara.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/neutral.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "id": "star_instructions",
+                    "speaker": "Samael",
+                    "text": "Me dijo que te enseñara el cielo. Mira esa, la que brilla un poquito más.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "id": "star_name",
+                    "speaker": "Samael",
+                    "text": "Se llama My White Lily.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/dreamy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "id": "star_certificate",
+                    "speaker": "Samael",
+                    "text": "¡TACHÁN! Es el certificado que papá quería darte.",
+                    "overlayImage": "assets/icons/MyLotus.webp",
+                    "pauseSkip": true,
+                    "character": {
+                        "sprite": "assets/characters/Samael/excited.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "id": "star_read",
+                    "speaker": "Samael",
+                    "text": "Ábrelo, ábrelo. Es para ti, Sam.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "id": "star_memory",
+                    "speaker": "Samael",
+                    "text": "Dice papá que aunque estén lejos, pueden ver el mismo cielo. A mí me pareció bien bonito.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/dreamy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "id": "star_secret",
+                    "speaker": "Samael",
+                    "text": "Ah... y no te vayas todavía.",
+                    "hideOverlay": true,
+                    "character": {
+                        "sprite": "assets/characters/Samael/nervous.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "id": "star_whatsapp",
+                    "speaker": "Samael",
+                    "text": "Jann tiene algo muy importante que decirte. Me pidió que revisaras WhatsApp.",
+                    "pauseSkip": true,
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "id": "star_no_spoilers",
+                    "speaker": "Samael",
+                    "text": "¡No sé si te lo puedo contar! Me hizo jurar que no arruinaría la sorpresa.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/smug.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "id": "star_thankyou",
+                    "speaker": "Samael",
+                    "text": "Gracias por ayudarme con la Navidad. Me divertí un montón contigo.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/dreamy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "id": "star_bye",
+                    "speaker": "Samael",
+                    "text": "Ahora sí, ¡feliz Navidad, Sam! ¡Bye!",
+                    "pauseSkip": true,
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "id": "star_lastlight",
+                    "speaker": "",
+                    "text": "Esta vez Samael desaparece de verdad. Su estrella sigue brillando.",
+                    "character": {
+                        "hide": true
+                    }
+                },
+                {
+                    "id": "star_end",
+                    "speaker": "",
+                    "text": "",
+                    "character": {
+                        "hide": true
+                    },
+                    "hideOverlay": true,
+                    "endScene": true,
+                    "musicFadeOut": true,
+                    "fadeToBlack": true
+                }
+            ]
+        }
+    ],
+    "finalChapter": true
+}

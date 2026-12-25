@@ -1,0 +1,21 @@
+{
+    "note": "Los umbrales activos están en chapter7.json (ending_selector). Esta lista es una referencia de edición.",
+    "endings": [
+        {
+            "id": "good",
+            "title": "Hasta dentro de diecisiete años",
+            "minimumHappiness": 25
+        },
+        {
+            "id": "neutral",
+            "title": "Una Navidad que recordar",
+            "minimumHappiness": 14,
+            "maximumHappiness": 24
+        },
+        {
+            "id": "sad",
+            "title": "Quizá en otra Navidad",
+            "maximumHappiness": 13
+        }
+    ]
+}

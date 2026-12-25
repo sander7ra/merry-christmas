@@ -1,0 +1,967 @@
+{
+    "chapter": 3,
+    "title": "Entre las estrellas",
+    "scenes": [
+        {
+            "id": "chapter3_scene1",
+            "background": "assets/backgrounds/garden.jpg",
+            "backgroundFallback": "assets/backgrounds/bedroom.jpg",
+            "music": "audio/music/cap1-2.mp3",
+            "dialogue": [
+                {
+                    "speaker": "Samael",
+                    "text": "¡Listo! Les dije a mis padres que hoy tampoco podían subir.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "",
+                    "text": "¿La araña volvió?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Ya hasta le puse nombre. Está con su esposa y como cuatro hijitos."
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Me estás describiendo una telenovela de arañas?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Se llama La rosa de la telaraña. JAJA, no."
+                },
+                {
+                    "speaker": "",
+                    "text": "La cámara cambia. Frente a ti, entre las ramas, hay una pequeña casa de madera."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Tachán.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    },
+                    "background": "assets/backgrounds/treehouse.jpg"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Papá la hizo cuando yo tenía cuatro años."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Una vez le pregunté si él tenía una así de pequeñito."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Me dijo que no, pero que siempre había querido una.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/dreamy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Entonces supongo que esta la hizo como la que se imaginaba."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Antes esta casa me parecía ENORME. Bueno, yo también era más pequeñx.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/excited.png"
+                    },
+                    "id": "ev3_1_10_0"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Tenía dos cojines y una mesita. Para mí era un castillo.",
+                    "id": "ev3_1_10_1"
+                },
+                {
+                    "speaker": "",
+                    "text": "¿También tenías un trono?",
+                    "id": "ev3_1_10_2"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Sí! Un cojín amarillo era el trono.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/smug.png"
+                    },
+                    "id": "ev3_1_10_3"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Papá tenía que cuidar la puerta. Mamá entraba gratis.",
+                    "id": "ev3_1_10_4"
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Cuál era la contraseña?",
+                    "id": "ev3_1_10_5"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "No quiero decirlo.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/embarrassed.png"
+                    },
+                    "id": "ev3_1_10_6"
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Por qué?",
+                    "id": "ev3_1_10_7"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "\"Pescadito con suéter\".",
+                    "id": "ev3_1_10_8"
+                },
+                {
+                    "speaker": "",
+                    "text": "Es una contraseña excelente.",
+                    "id": "ev3_1_10_9"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¿A que nadie la iba a adivinar?",
+                    "character": {
+                        "sprite": "assets/characters/Samael/laughing.png"
+                    },
+                    "id": "ev3_1_10_10"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Ya casi no hacemos eso. Pero me da risa acordarme.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/soft_smile.png"
+                    },
+                    "id": "ev3_1_10_11"
+                },
+                {
+                    "speaker": "",
+                    "text": "Se ve que le echó muchas ganas."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Sí.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Cuando estamos los tres aquí, ni dan ganas de bajar."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Aunque afuera esté lloviendo o algo así, aquí se siente bien."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¿Qué le pondrías? No se me ocurre por dónde empezar.",
+                    "id": "tree_feeling",
+                    "choices": [
+                        {
+                            "text": "Luces cálidas y mantas suaves.",
+                            "effects": {
+                                "samaelHappiness": 2
+                            },
+                            "next": "tree_feeling_1",
+                            "set": {
+                                "treeStyle": "warm"
+                            }
+                        },
+                        {
+                            "text": "Estrellas y adornos hechos a mano.",
+                            "effects": {
+                                "samaelHappiness": 2
+                            },
+                            "next": "tree_feeling_2",
+                            "set": {
+                                "treeStyle": "stars"
+                            }
+                        },
+                        {
+                            "text": "Algo sencillo, para que estén cómodos.",
+                            "effects": {
+                                "samaelHappiness": 1
+                            },
+                            "next": "tree_feeling_3",
+                            "set": {
+                                "treeStyle": "simple"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡SÍ! Se vería bien bonito cuando oscurezca.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    },
+                    "id": "tree_feeling_1"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Podríamos usar las lucecitas que guardamos cada año.",
+                    "next": "tree_feeling_join"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Podemos hacer estrellas de papel!",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    },
+                    "id": "tree_feeling_2"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Tengo un montón de hojas. Algunas tienen dibujos míos atrás, pero equis.",
+                    "next": "tree_feeling_join"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Sí. Con que estén cómodos.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/dreamy.png",
+                        "position": "right"
+                    },
+                    "id": "tree_feeling_3",
+                    "next": "tree_feeling_join"
+                },
+                {
+                    "speaker": "",
+                    "text": "",
+                    "id": "tree_feeling_join",
+                    "auto": true
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Voy por las cajas. ¡Ahorita vuelvo!",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "",
+                    "text": "Se asoma de nuevo por la puerta."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "No le digas a las arañas, eh."
+                },
+                {
+                    "speaker": "",
+                    "text": "",
+                    "id": "chapter3_scene1_end",
+                    "character": {
+                        "hide": true
+                    },
+                    "hideOverlay": true,
+                    "endScene": true,
+                    "musicFadeOut": true,
+                    "fadeToBlack": true
+                }
+            ]
+        },
+        {
+            "id": "chapter3_scene2",
+            "background": "assets/backgrounds/treehouse.jpg",
+            "backgroundFallback": "assets/backgrounds/bedroom.jpg",
+            "music": "audio/music/cap1-2.mp3",
+            "dialogue": [
+                {
+                    "speaker": "Samael",
+                    "text": "¡Encontré una caja! Pero no sé qué tiene.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/pensative.png",
+                        "position": "right"
+                    },
+                    "overlayImage": "assets/icons/memory_box.png"
+                },
+                {
+                    "speaker": "",
+                    "text": "Entre los objetos hay guirnaldas viejas y sobres de colores."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Mi papá guarda cosas de hace mil años. Mira, un boleto de cine."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Una servilleta con una foca dibujada."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Un mapache con una bufanda…",
+                    "character": {
+                        "sprite": "assets/characters/Samael/dreamy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Y esa fotografía?"
+                },
+                {
+                    "speaker": "",
+                    "text": "Dos personas mucho más jóvenes aparecen juntas. Reconoces algo en una de ellas.",
+                    "overlayImage": "assets/icons/photo_young.png",
+                    "overlayFallback": "assets/icons/photo1.png"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡ESPERA!",
+                    "character": {
+                        "sprite": "assets/characters/Samael/shock.png",
+                        "position": "right"
+                    },
+                    "hideOverlay": true
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Qué pasa?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Esa... esa no. Es del archivo secreto de mis padres."
+                },
+                {
+                    "speaker": "",
+                    "text": "Solo era una foto."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Una muy importante! Dame eso, anda."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Mejor la guardamos, ¿sí?",
+                    "id": "tree_photo",
+                    "choices": [
+                        {
+                            "text": "Claro. No tengo que ver algo privado.",
+                            "effects": {
+                                "samaelHappiness": 2
+                            },
+                            "next": "tree_photo_1"
+                        },
+                        {
+                            "text": "Me pareció reconocer a alguien.",
+                            "effects": {
+                                "samaelHappiness": 0
+                            },
+                            "next": "tree_photo_2"
+                        },
+                        {
+                            "text": "¿Por qué escondes todo? Me estás preocupando.",
+                            "effects": {
+                                "samaelHappiness": -1
+                            },
+                            "next": "tree_photo_3"
+                        }
+                    ]
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Gracias.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/neutral.png",
+                        "position": "right"
+                    },
+                    "id": "tree_photo_1"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Luego, sí. Luego te la enseño bien.",
+                    "next": "tree_photo_join"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¿A alguien?",
+                    "character": {
+                        "sprite": "assets/characters/Samael/shock.png",
+                        "position": "right"
+                    },
+                    "id": "tree_photo_2"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Ah, sí... hay gente que se parece. Pasa muchísimo."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "La guardaré aquí.",
+                    "next": "tree_photo_join"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Perdón.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/pensative.png",
+                        "position": "right"
+                    },
+                    "id": "tree_photo_3"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "No hiciste nada malo, de verdad. Es que aún no te puedo contar.",
+                    "next": "tree_photo_join"
+                },
+                {
+                    "speaker": "",
+                    "text": "",
+                    "id": "tree_photo_join",
+                    "auto": true
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Mira, ¡estrellitas! Estas sí te las puedo enseñar.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Algunas las hizo mamá con papá hace años."
+                },
+                {
+                    "speaker": "",
+                    "text": "Una de ellas está ligeramente torcida."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Esa es mi favorita."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "La voy a poner aquí, donde se vea.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/focused.png"
+                    },
+                    "id": "ev3_2_24_0"
+                },
+                {
+                    "speaker": "",
+                    "text": "La estrella tiene un lado más largo que el otro, y está hecha de papel ligeramente arrugado.",
+                    "id": "ev3_2_24_1"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Si ponemos todas las decoraciones viejas, quizá nadie note que hice algunas nuevas.",
+                    "id": "ev3_2_24_2"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Oye, ¿y si se ve muy gastado todo?",
+                    "character": {
+                        "sprite": "assets/characters/Samael/worried.png"
+                    },
+                    "id": "ev3_2_24_3"
+                },
+                {
+                    "speaker": "",
+                    "text": "¿A ti te molestan?",
+                    "id": "ev3_2_24_4"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "No. Me gustan mucho.",
+                    "id": "ev3_2_24_5"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Quería que este año se notara que hice algo diferente.",
+                    "id": "ev3_2_24_6"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Pero tampoco quiero tirar las cosas que me gustan.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/confused.png"
+                    },
+                    "id": "ev3_2_24_7"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¿Tú usarías las de antes o harías otras?",
+                    "id": "winter_tree_keepsake",
+                    "character": {
+                        "sprite": "assets/characters/Samael/pensative.png"
+                    },
+                    "choices": [
+                        {
+                            "text": "Conservaría las favoritas y añadiría algo nuevo.",
+                            "effects": {
+                                "samaelHappiness": 2
+                            },
+                            "next": "winter_tree_keepsake_1"
+                        },
+                        {
+                            "text": "Elegiría las que combinen mejor entre sí.",
+                            "effects": {
+                                "samaelHappiness": 1
+                            },
+                            "next": "winter_tree_keepsake_2"
+                        },
+                        {
+                            "text": "Podrías empezar desde cero.",
+                            "effects": {
+                                "samaelHappiness": 0
+                            },
+                            "next": "winter_tree_keepsake_3"
+                        }
+                    ]
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡SÍ! Las mezclamos.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/excited.png"
+                    },
+                    "id": "winter_tree_keepsake_1"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Mira, dejaré un espacio aquí para la estrella nueva.",
+                    "id": "ev3_2_24_10"
+                },
+                {
+                    "speaker": "",
+                    "text": "Dibuja tres pequeños círculos en su libreta.",
+                    "id": "ev3_2_24_11"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Y dejo la torcida junto a la nueva.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/soft_smile.png"
+                    },
+                    "next": "winter_tree_keepsake_join",
+                    "id": "ev3_2_24_12"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Eso también puede funcionar.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/focused.png"
+                    },
+                    "id": "winter_tree_keepsake_2"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Separaré las azules, las blancas... espera, hay un montón.",
+                    "id": "ev3_2_24_14"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Me quedan muchas más de las que pensaba.",
+                    "next": "winter_tree_keepsake_join",
+                    "id": "ev3_2_24_15"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Mmm. Tal vez habría espacio para cosas nuevas.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/pensative.png"
+                    },
+                    "id": "winter_tree_keepsake_3"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Igual la torcidita se queda. Me daría pena quitarla.",
+                    "next": "winter_tree_keepsake_join",
+                    "id": "ev3_2_24_17"
+                },
+                {
+                    "speaker": "",
+                    "text": "",
+                    "auto": true,
+                    "id": "winter_tree_keepsake_join"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Listoo. Pero esto todavía es secreto.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/excited.png"
+                    },
+                    "id": "ev3_2_24_19"
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Y hasta cuándo?",
+                    "id": "ev3_2_24_20"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Hasta que los traiga aquí en Navidad.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/smug.png"
+                    },
+                    "id": "ev3_2_24_21"
+                },
+                {
+                    "speaker": "",
+                    "text": "",
+                    "id": "chapter3_scene2_end",
+                    "character": {
+                        "hide": true
+                    },
+                    "hideOverlay": true,
+                    "endScene": true,
+                    "musicFadeOut": true,
+                    "fadeToBlack": true
+                }
+            ]
+        },
+        {
+            "id": "chapter3_scene3",
+            "background": "assets/backgrounds/treehouse_decorated.jpg",
+            "backgroundFallback": "assets/backgrounds/bedroom.jpg",
+            "music": "audio/music/cap1-2.mp3",
+            "dialogue": [
+                {
+                    "speaker": "",
+                    "text": "Cuando terminan, las decoraciones rodean las ventanas. Samael se sienta en un rincón y observa el resultado."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Está quedando bonito.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/dreamy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Solo falta que llegue Navidad."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Voy a apagar la luz grande un momento.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/focused.png"
+                    },
+                    "id": "ev3_3_2_0"
+                },
+                {
+                    "speaker": "",
+                    "text": "Las luces pequeñas quedan reflejadas en la ventana como estrellas suspendidas.",
+                    "id": "ev3_3_2_1"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Ahí está.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/dreamy.png"
+                    },
+                    "id": "ev3_3_2_2"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Si apago la grande, casi ni se ve el jardín desde aquí.",
+                    "id": "ev3_3_2_3"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Mira... parece que todo está flotando.",
+                    "id": "ev3_3_2_4"
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Te gusta mirar las estrellas?",
+                    "id": "ev3_3_2_5"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Sí. A veces llevo una manta y me quedo viendo.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/soft_smile.png"
+                    },
+                    "id": "ev3_3_2_6"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Una vez me inventé una constelación. Tenía forma de mapache.",
+                    "id": "ev3_3_2_7"
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Y la foca?",
+                    "id": "ev3_3_2_8"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "...",
+                    "character": {
+                        "sprite": "assets/characters/Samael/shock.png"
+                    },
+                    "id": "ev3_3_2_9"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¿Cómo sabes que también había una foca?",
+                    "character": {
+                        "sprite": "assets/characters/Samael/nervous.png"
+                    },
+                    "id": "ev3_3_2_10"
+                },
+                {
+                    "speaker": "",
+                    "text": "Solo fue una idea.",
+                    "id": "ev3_3_2_11"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Ah! Sí, sí. Yo también había pensado en eso.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/embarrassed.png"
+                    },
+                    "id": "ev3_3_2_12"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Una constelación de foca al lado del mapache.",
+                    "id": "ev3_3_2_13"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Quedaría bien.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/soft_smile.png"
+                    },
+                    "id": "ev3_3_2_14"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¿Sabes? Cuando era pequeñx pensaba que todas las casas tenían un lugar así."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Ahora sé que tuvimos suerte."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Papá se tardó muchísimo en hacerla."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Y me gustaría darles algo así a ellos alguna vez."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Oye... ¿tú quisieras tener una familia algún día?",
+                    "character": {
+                        "sprite": "assets/characters/Samael/pensative.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Si no quieres responder, no pasa nada.",
+                    "id": "tree_family",
+                    "choices": [
+                        {
+                            "text": "Sí. Me gustaría construir algo así con alguien.",
+                            "effects": {
+                                "samaelHappiness": 3
+                            },
+                            "next": "tree_family_1"
+                        },
+                        {
+                            "text": "No lo sé. Todavía hay mucho que quiero vivir.",
+                            "effects": {
+                                "samaelHappiness": 1
+                            },
+                            "next": "tree_family_2"
+                        },
+                        {
+                            "text": "No me gustaría pensar en eso ahora.",
+                            "effects": {
+                                "samaelHappiness": 0
+                            },
+                            "next": "tree_family_3"
+                        }
+                    ]
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "...",
+                    "character": {
+                        "sprite": "assets/characters/Samael/shock.png",
+                        "position": "right"
+                    },
+                    "id": "tree_family_1"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Ay, qué bonito."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Espero que se te dé, de verdad.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    },
+                    "next": "tree_family_join"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Eso también está bien.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/neutral.png",
+                        "position": "right"
+                    },
+                    "id": "tree_family_2"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Tampoco tienes que saberlo ya. A mí ni me preguntes qué voy a estudiar.",
+                    "next": "tree_family_join"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Entiendo.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/neutral.png",
+                        "position": "right"
+                    },
+                    "id": "tree_family_3"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Perdón, siento que me metí donde no debía.",
+                    "next": "tree_family_join"
+                },
+                {
+                    "speaker": "",
+                    "text": "",
+                    "id": "tree_family_join",
+                    "auto": true
+                },
+                {
+                    "speaker": "",
+                    "text": "Samael mira hacia la ventana."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "A mí me gusta esta familia.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/dreamy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Incluso cuando papá y mamá se pelean por quién dejó el vaso ahí."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Yo no cambiaría nada. Bueno... a veces que me dejen dormir más."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Me va a dar pena dejar de subir aquí cuando crezca.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/pensative.png"
+                    },
+                    "id": "ev3_3_20_0"
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Por qué tendrías que dejar de venir?",
+                    "id": "ev3_3_20_1"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "No sé, luego a los grandes ya no les gusta lo mismo.",
+                    "id": "ev3_3_20_2"
+                },
+                {
+                    "speaker": "",
+                    "text": "Puedes seguir teniendo cosas que te gustaban de pequeñx.",
+                    "id": "ev3_3_20_3"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Entonces voy a escribir una notita para cuando sea grande.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/relieved.png"
+                    },
+                    "id": "ev3_3_20_4"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Que venga aquí una vez al año, aunque tenga un montón de pendientes.",
+                    "id": "ev3_3_20_5"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Y si no viene... le quito dos galletas.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/smug.png"
+                    },
+                    "id": "ev3_3_20_6"
+                },
+                {
+                    "speaker": "",
+                    "text": "¿A quién le daría las galletas?",
+                    "id": "ev3_3_20_7"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "A mí, obvio. Aunque se me hace que al final voy a perder dos galletas.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/laughing.png"
+                    },
+                    "id": "ev3_3_20_8"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Decoración: casi lista.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    },
+                    "overlayImage": "assets/icons/book.png"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Otra estrellita en la libreta. Ya casi.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    },
+                    "hideOverlay": true
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Bueno, nos vemos. Y gracias por acompañarme."
+                },
+                {
+                    "speaker": "",
+                    "text": "",
+                    "id": "chapter3_scene3_end",
+                    "character": {
+                        "hide": true
+                    },
+                    "hideOverlay": true,
+                    "endScene": true,
+                    "musicFadeOut": true,
+                    "fadeToBlack": true
+                }
+            ],
+            "taskComplete": "tree"
+        }
+    ],
+    "task": "tree"
+}

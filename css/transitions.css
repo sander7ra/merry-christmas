@@ -1,0 +1,31 @@
+/* Cortinas de luz y fundidos; la transición oscura sigue marcando escenas. */
+.chapter-screen {
+    position: fixed; inset: 0; z-index: 9000; display: grid; place-items: center;
+    background: radial-gradient(ellipse at 50% 25%, #eff8ff 0%, #d6e8f4 52%, #a3c2d8 100%);
+    color: var(--navy); cursor: pointer; padding: 24px; text-align: center;
+}
+.chapter-content { width: min(900px, 100%); animation: titleAppear .8s ease both; }
+.chapter-content .winter-flake { color: var(--ice-500); margin: 0 0 25px; }
+#chapter-number, .final-label { font-size: clamp(12px,2vw,16px); letter-spacing: .25em; text-transform: uppercase; color: var(--blue-700); font-weight: 600; margin-bottom: 20px; }
+#chapter-title, #ending-title { font: 400 clamp(36px, 7vw, 82px)/1.1 var(--title-font); letter-spacing: -.04em; margin-bottom: 26px; overflow-wrap: break-word; }
+.chapter-continue { color: var(--muted); font-size: 15px; margin-top: 30px; }
+.final-content p:not(.final-label) { color: var(--muted); line-height: 1.5; }
+#ending-menu { margin-top: 27px; }
+#ending-screen { cursor: default; }
+@keyframes titleAppear { from { opacity: 0; transform: translateY(13px); filter: blur(5px); } to { opacity: 1; transform: translateY(0); filter: blur(0); } }
+#transition-overlay {
+    position: fixed; inset: 0; z-index: 99999; opacity: 0; pointer-events: none;
+    background: rgba(0,0,0,.98); backdrop-filter: blur(0);
+    transition: opacity .7s ease, backdrop-filter .7s ease;
+}
+#transition-overlay.active { opacity: 1; backdrop-filter: blur(17px); pointer-events: all; }
+
+/* Después de la sorpresa, el cielo sigue siendo la última imagen. */
+#ending-screen {
+    color: #f5fbff;
+    background: linear-gradient(160deg, #02081452, #071a33a8), url("../assets/backgrounds/cielonoche.jpg") center / cover no-repeat;
+}
+#ending-screen .winter-flake { color: #e8faff; text-shadow: 0 0 12px #93d3ff, 0 0 40px #9ddaff; }
+#ending-screen .final-label, #ending-screen .final-content p:not(.final-label) { color: #e5f2ff; }
+#ending-screen .ending-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 27px; }
+#ending-menu { margin-top: 0; }

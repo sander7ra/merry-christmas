@@ -1,0 +1,3319 @@
+{
+    "chapter": 1,
+    "title": "Sueño",
+    "scenes": [
+        {
+            "id": "chapter1_scene1",
+            "background": "assets/backgrounds/bedroom.jpg",
+            "music": "audio/music/cap1.mp3",
+            "backgroundEffect": "pan-left",
+            "dialogue": [
+                {
+                    "speaker": "¿?",
+                    "text": "...¿Hm?",
+                    "character": {
+                        "sprite": "assets/characters/Samael/neutral.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Espera.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/pensative.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "No puede ser.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/shock.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "¿Funcionó?"
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "¿De verdad... estás ahí?"
+                },
+                {
+                    "id": "choice_first_contact",
+                    "speaker": "",
+                    "text": "",
+                    "choices": [
+                        {
+                            "text": "¿Me estás hablando a mí?",
+                            "effects": {
+                                "samaelHappiness": 1
+                            },
+                            "next": "first_contact_1"
+                        },
+                        {
+                            "text": "¿Qué acaba de pasar?",
+                            "effects": {
+                                "samaelHappiness": 0
+                            },
+                            "next": "first_contact_2"
+                        }
+                    ]
+                },
+                {
+                    "id": "first_contact_1",
+                    "speaker": "¿?",
+                    "text": "¡Sí!",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Bueno..."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Creo que sí."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "O sea, si puedes ver esto y me estás contestando... ¡sí eres tú!"
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Wow..."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "De verdad funcionó.",
+                    "next": "after_first_contact"
+                },
+                {
+                    "id": "first_contact_2",
+                    "speaker": "¿?",
+                    "text": "Eso mismo me gustaría saber.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/pensative.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Llevaba mucho tiempo intentando esto."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Bueno, tampoco tantos años, eh."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Pero fueron un montón de intentos."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Y muchos libros."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Demasiados libros."
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Libros?"
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "¡Nada importante!",
+                    "character": {
+                        "sprite": "assets/characters/Samael/shock.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Lo importante es que estás aquí.",
+                    "next": "after_first_contact"
+                },
+                {
+                    "id": "after_first_contact",
+                    "speaker": "",
+                    "text": "¿Aquí dónde?"
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "...",
+                    "character": {
+                        "sprite": "assets/characters/Samael/pensative.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Ay. ¿Cómo te explico?"
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "A ver..."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Tú sigues donde estabas."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Y yo sigo aquí."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Pero ahora podemos hablar."
+                },
+                {
+                    "speaker": "",
+                    "text": "Eso no explica nada."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Sí, ya sé que no.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Pero funciona."
+                },
+                {
+                    "id": "choice_question_samael",
+                    "speaker": "",
+                    "text": "",
+                    "choices": [
+                        {
+                            "text": "¿Quién eres?",
+                            "effects": {
+                                "samaelHappiness": 0
+                            },
+                            "next": "ask_identity"
+                        },
+                        {
+                            "text": "¿Y por qué querías hablar conmigo?",
+                            "effects": {
+                                "samaelHappiness": 1
+                            },
+                            "next": "ask_reason"
+                        }
+                    ]
+                },
+                {
+                    "id": "ask_identity",
+                    "speaker": "¿?",
+                    "text": "Ah.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/neutral.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Cierto."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Creo que debería empezar por ahí."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Aunque..."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Antes de eso...",
+                    "next": "need_help"
+                },
+                {
+                    "id": "ask_reason",
+                    "speaker": "¿?",
+                    "text": "¡Porque necesito ayuda!",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Ayuda con qué?"
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Con algo muy importante."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Extremadamente importante."
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Qué tan importante?"
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Nivel..."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Nivel \"el destino de la Navidad depende de esto\"."
+                },
+                {
+                    "speaker": "",
+                    "text": "..."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Bueno, igual sí exageré."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Pero sí necesito ayuda.",
+                    "next": "why_me"
+                },
+                {
+                    "id": "need_help",
+                    "speaker": "¿?",
+                    "text": "En realidad... necesito tu ayuda.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Ayuda con qué?"
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Con algo muy importante."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Extremadamente importante."
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Así de importante?"
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Nivel..."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Nivel \"el destino de la Navidad depende de esto\"."
+                },
+                {
+                    "speaker": "",
+                    "text": "..."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Bueno, un poquito exagerado sí estuvo."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Pero sí necesito ayuda."
+                },
+                {
+                    "id": "why_me",
+                    "speaker": "",
+                    "text": "¿Y por qué yo?"
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "...",
+                    "character": {
+                        "sprite": "assets/characters/Samael/shock.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Porque..."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Se lo pedí a los dioses.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/neutral.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "",
+                    "text": "¿A los dioses?"
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Sí."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "A todos."
+                },
+                {
+                    "speaker": "",
+                    "text": "¿A todos?"
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Bueno..."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "A los que me iban a hacer caso."
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Y los dioses me mandaron a mí?"
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Exactamente.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Les dije:"
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "\"Oh, grandes seres superiores...\""
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "\"Necesito a alguien increíble, confiable y...\""
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Eh..."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "\"...disponible.\""
+                },
+                {
+                    "speaker": "",
+                    "text": "Eso te lo acabas de inventar, ¿verdad?"
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "¡¿Qué?!",
+                    "character": {
+                        "sprite": "assets/characters/Samael/shock.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "¿Estás dudando de los dioses?",
+                    "character": {
+                        "sprite": "assets/characters/Samael/angry.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "id": "choice_gods",
+                    "speaker": "",
+                    "text": "",
+                    "choices": [
+                        {
+                            "text": "Un poquito.",
+                            "effects": {
+                                "samaelHappiness": 0
+                            },
+                            "next": "gods_doubt"
+                        },
+                        {
+                            "text": "Te creeré... por ahora.",
+                            "effects": {
+                                "samaelHappiness": 1
+                            },
+                            "next": "gods_believe"
+                        },
+                        {
+                            "text": "Claro. Los dioses. Obviamente.",
+                            "effects": {
+                                "samaelHappiness": -1
+                            },
+                            "next": "gods_sarcasm"
+                        }
+                    ]
+                },
+                {
+                    "id": "gods_doubt",
+                    "speaker": "¿?",
+                    "text": "Qué poca fe.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/neutral.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Después de todo lo que hicieron para traerte hasta aquí."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Bueno..."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "La verdad ni sé qué hicieron."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Pero algo hicieron.",
+                    "next": "christmas_plan"
+                },
+                {
+                    "id": "gods_believe",
+                    "speaker": "¿?",
+                    "text": "¡Perfecto!",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "¡Entonces ya no tengo que explicar cómo funciona!"
+                },
+                {
+                    "speaker": "",
+                    "text": "No dije eso."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Shhh."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Ya me creíste tantito."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Bueno, déjame disfrutarlo.",
+                    "next": "christmas_plan"
+                },
+                {
+                    "id": "gods_sarcasm",
+                    "speaker": "¿?",
+                    "text": "¡Exacto!",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Ves, tú sí entiendes."
+                },
+                {
+                    "speaker": "",
+                    "text": "Estaba siendo sarcásticx."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "..."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Voy a fingir que no escuché esa parte.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/neutral.png",
+                        "position": "right"
+                    },
+                    "next": "christmas_plan"
+                },
+                {
+                    "id": "christmas_plan",
+                    "speaker": "¿?",
+                    "text": "En fin."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Quiero preparar algo para mis padres esta Navidad."
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Una sorpresa?"
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Sí.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Mis padres siempre hacen un montón de cosas por mí."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Siempre."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Incluso cuando están cansados."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Incluso cuando tienen trabajo."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Y luego se duermen en el sillón porque ya no pueden más."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Últimamente han estado muy ocupados.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/pensative.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "No me molesta que trabajen, obvio."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Pero..."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Pero esta vez quiero que se sienten y no tengan que hacer nada."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Aunque sea solo ese día."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Que también les toque una sorpresa, pues."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Algo que no tengan que organizar ellos."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Algo que yo pueda hacer."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Bueno..."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Yo y..."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "..."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Yo y tú.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Yo?"
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "¡Sí!"
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Para eso te mandaron los dioses."
+                },
+                {
+                    "speaker": "",
+                    "text": "Otra vez con los dioses."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "¿Qué? Funcionan."
+                },
+                {
+                    "id": "choice_help",
+                    "speaker": "",
+                    "text": "",
+                    "choices": [
+                        {
+                            "text": "Va, te ayudo.",
+                            "effects": {
+                                "samaelHappiness": 2
+                            },
+                            "next": "help_yes"
+                        },
+                        {
+                            "text": "Primero cuéntame qué tienes pensado.",
+                            "effects": {
+                                "samaelHappiness": 1
+                            },
+                            "next": "help_plan"
+                        },
+                        {
+                            "text": "¿Y si no quiero ayudarte?",
+                            "effects": {
+                                "samaelHappiness": -1
+                            },
+                            "next": "help_no"
+                        }
+                    ]
+                },
+                {
+                    "id": "help_yes",
+                    "speaker": "¿?",
+                    "text": "¿En serio?",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "¡Sabía que dirías que sí!"
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "..."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Quiero decir..."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Tenía la esperanza de que dijeras que sí.",
+                    "next": "introduction"
+                },
+                {
+                    "id": "help_plan",
+                    "speaker": "¿?",
+                    "text": "Ah, sí. Tienes razón.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/pensative.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Aunque todavía no tengo todo planeado."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Justamente necesito ayuda con eso."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Tengo algunas ideas."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Muchas ideas."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Demasiadas ideas."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Varias suenan mejor en mi cabeza, eso sí."
+                },
+                {
+                    "speaker": "",
+                    "text": "Eso suena tranquilizador."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Por eso te necesito.",
+                    "next": "introduction"
+                },
+                {
+                    "id": "help_no",
+                    "speaker": "¿?",
+                    "text": "¿Ah, no?",
+                    "character": {
+                        "sprite": "assets/characters/Samael/shock.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Bueno..."
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Bueno qué?"
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Es que sí necesito ayuda."
+                },
+                {
+                    "speaker": "",
+                    "text": "Ya, pero no te he dicho que sí."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Ya sé."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "¿Me escuchas un ratito nada más?"
+                },
+                {
+                    "speaker": "",
+                    "text": "Eso sí puedo hacerlo."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "¡Va! Nomás te cuento la idea."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Luego tú decides.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "",
+                    "text": "Eso está mejor."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Trato.",
+                    "next": "introduction"
+                },
+                {
+                    "id": "introduction",
+                    "speaker": "¿?",
+                    "text": "Ah."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Espera."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Ni siquiera me he presentado."
+                },
+                {
+                    "speaker": "",
+                    "text": "No."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Genial."
+                },
+                {
+                    "speaker": "¿?",
+                    "text": "Llevamos aquí no sé cuánto y tú ni sabes cómo me llamo."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Soy Samael.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "id": "choice_name",
+                    "speaker": "",
+                    "text": "",
+                    "choices": [
+                        {
+                            "text": "Qué lindo nombre.",
+                            "effects": {
+                                "samaelHappiness": 2
+                            },
+                            "next": "name_cute"
+                        },
+                        {
+                            "text": "Samael... ya veo.",
+                            "effects": {
+                                "samaelHappiness": 0
+                            },
+                            "next": "name_familiar"
+                        }
+                    ]
+                },
+                {
+                    "id": "name_cute",
+                    "speaker": "Samael",
+                    "text": "¿Sí?",
+                    "character": {
+                        "sprite": "assets/characters/Samael/blushing.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "A mí también me gusta."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Bueno..."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Sería raro que no me gustara."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Lo he tenido trece años."
+                },
+                {
+                    "speaker": "",
+                    "text": "Tienes trece."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Sip."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Trece añotes. Ya casi catorce, eh.",
+                    "next": "final_conversation"
+                },
+                {
+                    "id": "name_familiar",
+                    "speaker": "Samael",
+                    "text": "...",
+                    "character": {
+                        "sprite": "assets/characters/Samael/neutral.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¿\"Ya veo\"?"
+                },
+                {
+                    "speaker": "",
+                    "text": "Sí."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¿Qué significa \"ya veo\"?"
+                },
+                {
+                    "speaker": "",
+                    "text": "Nada."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Ajá."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¿Conoces a alguien con ese nombre?"
+                },
+                {
+                    "id": "choice_familiar_name",
+                    "speaker": "",
+                    "text": "",
+                    "choices": [
+                        {
+                            "text": "Quizá.",
+                            "effects": {
+                                "samaelHappiness": 0
+                            },
+                            "next": "familiar_maybe"
+                        },
+                        {
+                            "text": "Solo me resulta familiar.",
+                            "effects": {
+                                "samaelHappiness": 0
+                            },
+                            "next": "familiar_only"
+                        },
+                        {
+                            "text": "No, no importa.",
+                            "effects": {
+                                "samaelHappiness": 1
+                            },
+                            "next": "familiar_drop"
+                        }
+                    ]
+                },
+                {
+                    "id": "familiar_maybe",
+                    "speaker": "Samael",
+                    "text": "Ah.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/shock.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Qué..."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Qué... coincidencia."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Enorme coincidencia."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Hay un montón de Samaeles por ahí."
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Sí?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Miles."
+                },
+                {
+                    "speaker": "",
+                    "text": "Nunca he conocido uno."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Bueno."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Ahora conoces uno."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Tema resuelto.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    },
+                    "next": "final_conversation"
+                },
+                {
+                    "id": "familiar_only",
+                    "speaker": "Samael",
+                    "text": "Familiar.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/pensative.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Curioso."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Rarísimo, en serio."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Pero seguramente es una coincidencia."
+                },
+                {
+                    "speaker": "",
+                    "text": "No dije que no lo fuera."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Perfecto."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Entonces estamos de acuerdo."
+                },
+                {
+                    "speaker": "",
+                    "text": "Tampoco dije eso."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡En fin! No importa.",
+                    "next": "final_conversation"
+                },
+                {
+                    "id": "familiar_drop",
+                    "speaker": "Samael",
+                    "text": "...",
+                    "character": {
+                        "sprite": "assets/characters/Samael/neutral.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Está bien."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Si tú dices.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    },
+                    "next": "final_conversation"
+                },
+                {
+                    "id": "final_conversation",
+                    "speaker": "Samael",
+                    "text": "Bueno."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Ya sabes mi nombre."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Ya sabes que necesito ayuda."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Y lo de los dioses, obviamente, es cien por ciento verdad."
+                },
+                {
+                    "speaker": "",
+                    "text": "Eso último sigue en duda."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "No importa."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Mañana..."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Bueno."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Cuando volvamos a hablar."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Te voy a enseñar mis ideas. Tengo una libreta llena."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Necesitamos organizar muchas cosas."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Y evitar que mis padres descubran absolutamente nada."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Tengo una lista mental de cosas que necesito hacer.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/excited.png"
+                    },
+                    "id": "ev1_1_205_0"
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Mental?",
+                    "id": "ev1_1_205_1"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Sí. Las listas normales se pueden perder.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/nervous.png"
+                    },
+                    "id": "ev1_1_205_2"
+                },
+                {
+                    "speaker": "",
+                    "text": "También se te puede olvidar lo que piensas.",
+                    "id": "ev1_1_205_3"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡No!",
+                    "character": {
+                        "sprite": "assets/characters/Samael/pout.png"
+                    },
+                    "id": "ev1_1_205_4"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "...",
+                    "character": {
+                        "sprite": "assets/characters/Samael/confused.png"
+                    },
+                    "id": "ev1_1_205_5"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Espepra... ¿qué estaba diciendo?",
+                    "id": "ev1_1_205_6"
+                },
+                {
+                    "speaker": "",
+                    "text": "Que no pierdes las listas.",
+                    "id": "ev1_1_205_7"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "JAJA, ¿ves? Por eso me sirve que estés aquí.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/laughing.png"
+                    },
+                    "id": "ev1_1_205_8"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Ya no tengo que acordarme de todo sin ayuda.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/soft_smile.png"
+                    },
+                    "id": "ev1_1_205_9"
+                },
+                {
+                    "speaker": "",
+                    "text": "Lo de que no se enteren va a estar difícil."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Nah.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Se me da bien guardar secretos."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "..."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Bueno, depende de quién pregunte."
+                },
+                {
+                    "speaker": "",
+                    "text": "Eso no inspira confianza."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Funcionará!"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Ah."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Y..."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Oye... gracias por venir.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/neutral.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Aparecer?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Sí."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Yo..."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "..."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "No estaba segurx de que alguien me fuera a contestar."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Bueno. Nos vemos, ¿sí?",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "id": "end_scene_1",
+                    "speaker": "",
+                    "text": "",
+                    "character": {
+                        "hide": true
+                    },
+                    "endScene": true,
+                    "musicFadeOut": true,
+                    "fadeToBlack": true
+                }
+            ]
+        },
+        {
+            "id": "chapter1_scene2",
+            "background": "assets/backgrounds/bedroom.jpg",
+            "music": "audio/music/cap1-2.mp3",
+            "dialogue": [
+                {
+                    "speaker": "Samael",
+                    "text": "...",
+                    "character": {
+                        "sprite": "assets/characters/Samael/sleepy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Mm..."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Cinco minutos más..."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "..."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "..."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "..."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡¿AH?!",
+                    "character": {
+                        "sprite": "assets/characters/Samael/shock.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡¿DESDE CUÁNDO ESTÁS AHÍ?!"
+                },
+                {
+                    "speaker": "",
+                    "text": "Buenos días."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Buenos días!",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Espera."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "No."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "No, no, no."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Nooo, me acabo de despertar.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/blushing.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "",
+                    "text": "Acabas de despertar."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Exactamente!"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Dame..."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Eh..."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Dame cinco minutos, por favor."
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Cinco?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Diez."
+                },
+                {
+                    "speaker": "",
+                    "text": "Acabas de aumentar el tiempo."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Es que me vas a distraer!"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Quédate aquí."
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Aquí?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Sí."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "No te muevas."
+                },
+                {
+                    "speaker": "",
+                    "text": "No puedo moverme."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Perfecto."
+                },
+                {
+                    "speaker": "",
+                    "text": "..."
+                },
+                {
+                    "speaker": "",
+                    "text": "La habitación queda completamente en silencio.",
+                    "character": {
+                        "hide": true
+                    }
+                },
+                {
+                    "speaker": "",
+                    "text": "Bueno."
+                },
+                {
+                    "speaker": "",
+                    "text": "Supongo que puedo esperar."
+                },
+                {
+                    "id": "room_wait_choice",
+                    "speaker": "",
+                    "text": "",
+                    "choices": [
+                        {
+                            "text": "Mirar el escritorio.",
+                            "effects": {
+                                "samaelHappiness": 0
+                            },
+                            "next": "inspect_desk"
+                        },
+                        {
+                            "text": "Mirar alrededor de la habitación.",
+                            "effects": {
+                                "samaelHappiness": 0
+                            },
+                            "next": "inspect_room"
+                        },
+                        {
+                            "text": "Revisar el mueble junto a la pared.",
+                            "effects": {
+                                "samaelHappiness": 0
+                            },
+                            "next": "inspect_photo"
+                        },
+                        {
+                            "text": "Esperar sin tocar nada.",
+                            "effects": {
+                                "samaelHappiness": 1
+                            },
+                            "next": "wait_quietly"
+                        }
+                    ]
+                },
+                {
+                    "id": "inspect_desk",
+                    "speaker": "",
+                    "text": "El escritorio está lleno de cosas.",
+                    "background": "assets/backgrounds/desk.jpg"
+                },
+                {
+                    "speaker": "",
+                    "text": "Hay una computadora, algunos cables, hojas dobladas, lápices, vasos vacíos y varios libros apilados sin ningún orden aparente."
+                },
+                {
+                    "speaker": "",
+                    "text": "Parece que nunca organiza nada."
+                },
+                {
+                    "speaker": "",
+                    "text": "Uno de los libros tiene varias páginas marcadas."
+                },
+                {
+                    "speaker": "",
+                    "text": "Hm..."
+                },
+                {
+                    "speaker": "",
+                    "text": "Antes de poder mirar mejor, decides dejarlo donde estaba."
+                },
+                {
+                    "speaker": "",
+                    "text": "",
+                    "next": "room_wait_choice",
+                    "auto": true
+                },
+                {
+                    "id": "inspect_room",
+                    "speaker": "",
+                    "text": "La habitación está llena de pequeños detalles.",
+                    "background": "assets/backgrounds/bedroom.jpg"
+                },
+                {
+                    "speaker": "",
+                    "text": "Hay dibujos pegados en las paredes, juguetes, libros, una sudadera tirada sobre una silla y varias cosas que parecen haber sido acomodadas con cariño... aunque no necesariamente con orden."
+                },
+                {
+                    "speaker": "",
+                    "text": "Definitivamente vive alguien aquí."
+                },
+                {
+                    "speaker": "",
+                    "text": "",
+                    "next": "room_wait_choice",
+                    "auto": true
+                },
+                {
+                    "id": "inspect_photo",
+                    "speaker": "",
+                    "text": "Cerca de la pared hay un mueble pequeño con varios objetos encima.",
+                    "background": "assets/backgrounds/bedroom.jpg",
+                    "set": {
+                        "sawPhoto": true
+                    }
+                },
+                {
+                    "speaker": "",
+                    "text": "Entre ellos hay una fotografía."
+                },
+                {
+                    "speaker": "",
+                    "text": "..."
+                },
+                {
+                    "speaker": "",
+                    "text": "Te acercas un poco más.",
+                    "overlayImage": "assets/icons/photo1.png"
+                },
+                {
+                    "speaker": "",
+                    "text": "...",
+                    "hideOverlay": true
+                },
+                {
+                    "speaker": "",
+                    "text": "En la fotografía está Samael, mucho más pequeñx, acompañado de dos adultos."
+                },
+                {
+                    "speaker": "",
+                    "text": "Los tres están sonriendo."
+                },
+                {
+                    "speaker": "",
+                    "text": "..."
+                },
+                {
+                    "speaker": "",
+                    "text": "Esa gente..."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Ya volví!",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "",
+                    "text": "Ah."
+                },
+                {
+                    "speaker": "",
+                    "text": "Regresas rápidamente la fotografía a su lugar."
+                },
+                {
+                    "speaker": "",
+                    "text": "Samael entra a la habitación, ahora vestido y con el cabello más acomodado."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¿Me extrañaste?"
+                },
+                {
+                    "id": "choice_missed_me",
+                    "speaker": "",
+                    "text": "",
+                    "choices": [
+                        {
+                            "text": "Muchísimo.",
+                            "effects": {
+                                "samaelHappiness": 2
+                            },
+                            "next": "missed_yes"
+                        },
+                        {
+                            "text": "Fueron como diez minutos.",
+                            "effects": {
+                                "samaelHappiness": 0
+                            },
+                            "next": "missed_ten_minutes"
+                        },
+                        {
+                            "text": "No.",
+                            "effects": {
+                                "samaelHappiness": -1
+                            },
+                            "next": "missed_no"
+                        }
+                    ]
+                },
+                {
+                    "id": "missed_yes",
+                    "speaker": "Samael",
+                    "text": "Lo sabía.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Soy muy extrañable."
+                },
+                {
+                    "speaker": "",
+                    "text": "Claro."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Especialmente en..."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "..."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "En personas."
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Cómo que en personas?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Sí."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Sí, bueno, tú sabes."
+                },
+                {
+                    "speaker": "",
+                    "text": "",
+                    "next": "notebook_intro",
+                    "auto": true
+                },
+                {
+                    "id": "missed_ten_minutes",
+                    "speaker": "Samael",
+                    "text": "¡Diez minutos pueden sentirse eternos!",
+                    "character": {
+                        "sprite": "assets/characters/Samael/shock.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "",
+                    "text": "No fueron eternos."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Para mí sí."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Aunque..."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Digo, me estaba arreglando."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Así que quizá no."
+                },
+                {
+                    "speaker": "",
+                    "text": "",
+                    "next": "notebook_intro",
+                    "auto": true
+                },
+                {
+                    "id": "missed_no",
+                    "speaker": "Samael",
+                    "text": "...",
+                    "character": {
+                        "sprite": "assets/characters/Samael/angry.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Auch. Bueno, me lo busqué."
+                },
+                {
+                    "speaker": "",
+                    "text": "Tú preguntaste."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Podías mentir un poquito!"
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Tú sí sabes mentir?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "..."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Estamos cambiando de tema."
+                },
+                {
+                    "speaker": "",
+                    "text": "",
+                    "next": "notebook_intro",
+                    "auto": true
+                },
+                {
+                    "id": "wait_quietly",
+                    "speaker": "",
+                    "text": "Decides esperar sin tocar nada."
+                },
+                {
+                    "speaker": "",
+                    "text": "La habitación sigue en silencio durante un momento."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Ya volví!",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "",
+                    "text": "Samael entra a la habitación, ahora vestido y con el cabello más acomodado."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¿Me extrañaste?"
+                },
+                {
+                    "speaker": "",
+                    "text": "Acabas de irte."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Eso no responde mi pregunta."
+                },
+                {
+                    "speaker": "",
+                    "text": "",
+                    "next": "notebook_intro",
+                    "auto": true
+                },
+                {
+                    "id": "notebook_intro",
+                    "speaker": "Samael",
+                    "text": "Hoy sí vamos a organizarnos.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Mira."
+                },
+                {
+                    "speaker": "",
+                    "text": "",
+                    "overlayImage": "assets/icons/book.png"
+                },
+                {
+                    "speaker": "",
+                    "text": "...",
+                    "hideOverlay": true
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Bonita, ¿verdad?"
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Esto es un plan?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Sí!"
+                },
+                {
+                    "speaker": "",
+                    "text": "Parece evidencia de un crimen."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Qué exageradx."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Lo estuve pensando ayer."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Pensé en hacer un pastel de tres leches."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Aunque no sé si me vaya a salir."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Bueno, vamos a intentarlo."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Pero también pensé que podríamos decorar la casa del árbol porque ahí podemos estar los tres y poner luces y quizá llevar cobijas porque hace frío y también tenemos unas estrellas guardadas de hace mucho y—"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Y el regalo!"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Necesito un regalo increíble."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Bueno, dos."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "O uno para los dos."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Aunque creo que dos sería mejor."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Pero si hacemos dos necesitamos pensar qué le gusta a cada uno y—"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Ah!"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Y podemos poner en la casa del árbol una alfombra que tenemos guardada en el almacén y también podemos hacer que—"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "...",
+                    "character": {
+                        "sprite": "assets/characters/Samael/pensative.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Perdón."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Creo que estoy hablando demasiado."
+                },
+                {
+                    "id": "choice_talking_fast",
+                    "speaker": "",
+                    "text": "",
+                    "choices": [
+                        {
+                            "text": "No, tú sigue. Te estoy entendiendo. <3",
+                            "effects": {
+                                "samaelHappiness": 2
+                            },
+                            "next": "talking_fast_comfort"
+                        },
+                        {
+                            "text": "Espera, tantito más despacio, ¿sí?",
+                            "effects": {
+                                "samaelHappiness": 0
+                            },
+                            "next": "talking_fast_slow"
+                        }
+                    ]
+                },
+                {
+                    "id": "talking_fast_comfort",
+                    "speaker": "Samael",
+                    "text": "...",
+                    "character": {
+                        "sprite": "assets/characters/Samael/shock.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "S-sí."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Entonces..."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Podemos empezar por la casa del árbol.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Tenemos una alfombra guardada que casi nunca usamos."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Creo que quedaría bonita ahí."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Después podríamos poner algunas luces alrededor de la ventana..."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Y así hay sitio para sentarnos."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¿Así está mejor?"
+                },
+                {
+                    "speaker": "",
+                    "text": "Mucho mejor."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Bien."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Entonces sigo.",
+                    "next": "dessert_intro"
+                },
+                {
+                    "id": "talking_fast_slow",
+                    "speaker": "Samael",
+                    "text": "Ah...",
+                    "character": {
+                        "sprite": "assets/characters/Samael/neutral.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Perdón, perdón!"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Perdón."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Es que cuando me emociono se me juntan todas las ideas y—"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "..."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Justo como ahora."
+                },
+                {
+                    "speaker": "",
+                    "text": "Exactamente."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Va. Respira, Samael."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Voy."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "A."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Hablar."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Más."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Despacio."
+                },
+                {
+                    "speaker": "",
+                    "text": "Tampoco tanto."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Decídete!"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Bueno."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Vamos por partes."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Tengo tres cosas importantes."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Una..."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "El postre."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Dos..."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Decorar."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Y tres..."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Y un regalo para mis padres."
+                },
+                {
+                    "speaker": "",
+                    "text": "Eso ya se entiende mucho mejor."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Ves!"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Soy buenísimo explicando."
+                },
+                {
+                    "speaker": "",
+                    "text": "Después de pedirte que fueras más lento."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Bueno, pero lo logré."
+                },
+                {
+                    "speaker": "",
+                    "text": "",
+                    "next": "dessert_intro",
+                    "auto": true
+                },
+                {
+                    "id": "dessert_intro",
+                    "speaker": "Samael",
+                    "text": "Primero pensé en esto."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Quiero hacer algo yo."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "No comprarlo."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Hacerlo."
+                },
+                {
+                    "id": "choice_dessert",
+                    "speaker": "",
+                    "text": "",
+                    "choices": [
+                        {
+                            "text": "¿Sabes cocinar?",
+                            "effects": {
+                                "samaelHappiness": 0
+                            },
+                            "next": "dessert_cook"
+                        },
+                        {
+                            "text": "¿Qué postre les gusta?",
+                            "effects": {
+                                "samaelHappiness": 1
+                            },
+                            "next": "dessert_taste"
+                        },
+                        {
+                            "text": "Hacerlo tú suena más especial.",
+                            "effects": {
+                                "samaelHappiness": 2
+                            },
+                            "next": "dessert_special"
+                        }
+                    ]
+                },
+                {
+                    "id": "dessert_cook",
+                    "speaker": "Samael",
+                    "text": "...",
+                    "character": {
+                        "sprite": "assets/characters/Samael/pensative.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "",
+                    "text": "Samael."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Sé usar un horno."
+                },
+                {
+                    "speaker": "",
+                    "text": "Eso no responde mi pregunta."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Sé dónde están los ingredientes."
+                },
+                {
+                    "speaker": "",
+                    "text": "Samael."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "..."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "He visto cocinar muchas veces."
+                },
+                {
+                    "speaker": "",
+                    "text": "Eso sigue sin responder."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Por eso estás aquí!"
+                },
+                {
+                    "speaker": "",
+                    "text": "Ah."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Los dioses pensaron en todo."
+                },
+                {
+                    "speaker": "",
+                    "text": "Claro.",
+                    "next": "tree_intro"
+                },
+                {
+                    "id": "dessert_taste",
+                    "speaker": "Samael",
+                    "text": "Hmmm...",
+                    "character": {
+                        "sprite": "assets/characters/Samael/pensative.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "A papá le gustan muchas cosas."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Aunque siempre dice que no quiere demasiado dulce."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Y mamá..."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "A mamá le gusta el pastel de tres leches."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Pero quiero hacer algo que puedan comer los dos."
+                },
+                {
+                    "speaker": "",
+                    "text": "Tres leches, pero sin que quede empalagoso."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Exactamente."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Y que se vea bonito."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Muy bonito."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Como esos pasteles que da tristeza cortar."
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Entonces para qué hacerlo?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Para tomarle fotos primero.",
+                    "next": "tree_intro"
+                },
+                {
+                    "id": "dessert_special",
+                    "speaker": "Samael",
+                    "text": "¡Eso pensé!",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Ellos siempre hacen cosas para mí."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Así que quiero que esta vez haya algo hecho especialmente para ellos."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Aunque quede medio feo."
+                },
+                {
+                    "speaker": "",
+                    "text": "Seguro estará bien."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Eso dices porque todavía no me has visto cocinar.",
+                    "next": "tree_intro"
+                },
+                {
+                    "id": "tree_intro",
+                    "speaker": "Samael",
+                    "text": "Después está la casa del árbol."
+                },
+                {
+                    "speaker": "",
+                    "text": "Esta parte me gusta muchísimo."
+                },
+                {
+                    "id": "choice_treehouse",
+                    "speaker": "",
+                    "text": "",
+                    "choices": [
+                        {
+                            "text": "¿Por qué la casa del árbol?",
+                            "effects": {
+                                "samaelHappiness": 1
+                            },
+                            "next": "tree_why"
+                        },
+                        {
+                            "text": "¿Tus padres no suben ahí?",
+                            "effects": {
+                                "samaelHappiness": 0
+                            },
+                            "next": "tree_parents"
+                        },
+                        {
+                            "text": "Se ve bonita.",
+                            "effects": {
+                                "samaelHappiness": 2
+                            },
+                            "next": "tree_pretty"
+                        }
+                    ]
+                },
+                {
+                    "id": "tree_why",
+                    "speaker": "Samael",
+                    "text": "Porque es especial.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/neutral.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Mi papá la construyó para mí cuando tenía cuatro años."
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Él solo?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Sí."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Bueno, le ayudaron con algunas cosas."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Pero prácticamente no descansó hasta terminarla."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Me acuerdo perfectamente."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Empezó un lunes."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Eran como las nueve y cuarto de la mañana cuando llegó con las primeras tablas."
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Te acuerdas de la hora?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Sí."
+                },
+                {
+                    "speaker": "",
+                    "text": "Tenías cuatro años."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Sí."
+                },
+                {
+                    "speaker": "",
+                    "text": "..."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¿Qué?"
+                },
+                {
+                    "speaker": "",
+                    "text": "Nada."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Bueno..."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Me contó que cuando era pequeño siempre había querido tener una."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Nunca pudo."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Así que cuando yo le pedí una..."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Me dijo que yo sí iba a tenerla.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "La terminó en menos de una semana."
+                },
+                {
+                    "speaker": "",
+                    "text": "Debe querer mucho esa casa también."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Muchísimo."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Por eso quiero decorarla."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Quiero que cuando suban se sienta como..."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Como nuestra Navidad.",
+                    "next": "gift_intro"
+                },
+                {
+                    "id": "tree_parents",
+                    "speaker": "Samael",
+                    "text": "Normalmente sí.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/neutral.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Pero les prohibí subir."
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Les prohibiste?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Sí."
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Y no sospecharon?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "..."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Tal vez."
+                },
+                {
+                    "speaker": "",
+                    "text": "Samael."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Inventé una excusa!"
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Cuál?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Les dije que..."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Había..."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Una araña."
+                },
+                {
+                    "speaker": "",
+                    "text": "..."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Grande."
+                },
+                {
+                    "speaker": "",
+                    "text": "..."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Muy grande."
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Y eso funcionó?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Papá quiso subir a sacarla."
+                },
+                {
+                    "speaker": "",
+                    "text": "Claro que quiso."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Así que después dije que ya se había ido."
+                },
+                {
+                    "speaker": "",
+                    "text": "Tu plan es excelente."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Lo sé!",
+                    "next": "gift_intro"
+                },
+                {
+                    "id": "tree_pretty",
+                    "speaker": "Samael",
+                    "text": "¿Sí?",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Mi papá la hizo."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Cuando tenía cuatro años."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Dijo que iba a hacerme la mejor casa del árbol del mundo."
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Y lo hizo?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Sí."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Definitivamente."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Quiero llenarla de luces."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Y poner almohadas."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Y mantas."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Y la alfombra."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Y quizá un arbolito pequeño."
+                },
+                {
+                    "speaker": "",
+                    "text": "Eso es mucho."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Es Navidad."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Nunca es demasiado.",
+                    "next": "gift_intro"
+                },
+                {
+                    "id": "gift_intro",
+                    "speaker": "Samael",
+                    "text": "Y después..."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "El problema.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/pensative.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "",
+                    "text": "¿El regalo?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Exacto."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "No tengo idea de qué regalarles."
+                },
+                {
+                    "id": "choice_gift",
+                    "speaker": "",
+                    "text": "",
+                    "choices": [
+                        {
+                            "text": "Haz algo tú mismo.",
+                            "effects": {
+                                "samaelHappiness": 1
+                            },
+                            "next": "gift_make"
+                        },
+                        {
+                            "text": "Podemos pensar en lo que les gusta.",
+                            "effects": {
+                                "samaelHappiness": 1
+                            },
+                            "next": "gift_list"
+                        },
+                        {
+                            "text": "¿Uno para cada uno o uno para los dos?",
+                            "effects": {
+                                "samaelHappiness": 0
+                            },
+                            "next": "gift_both"
+                        }
+                    ]
+                },
+                {
+                    "id": "gift_make",
+                    "speaker": "Samael",
+                    "text": "Algo hecho por mí...",
+                    "character": {
+                        "sprite": "assets/characters/Samael/pensative.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Eso podría funcionar."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Aunque quiero que sea algo que puedan conservar."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Algo que de verdad quieran guardar, ya sabes."
+                },
+                {
+                    "speaker": "",
+                    "text": "Eso fue muy específico."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Una vez hice algo de plastilina. No preguntes.",
+                    "next": "first_task_intro"
+                },
+                {
+                    "id": "gift_list",
+                    "speaker": "Samael",
+                    "text": "¡Sí!",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Podemos hacer una lista."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Papá tiene muchas cosas que le gustan."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Mamá también."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Aunque..."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Los dos me dicen lo mismo: “No necesito nada”."
+                },
+                {
+                    "speaker": "",
+                    "text": "Eso complica las cosas."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Muchísimo."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡PERO NO ME DAN NI UNA PISTA!"
+                },
+                {
+                    "speaker": "",
+                    "text": "Investigando."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "..."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Eso sonó como si fuéramos detectives."
+                },
+                {
+                    "speaker": "",
+                    "text": "No de esa forma."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Ah."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Entonces sí.",
+                    "next": "first_task_intro"
+                },
+                {
+                    "id": "gift_both",
+                    "speaker": "Samael",
+                    "text": "No sé.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/pensative.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Pensé en uno para cada uno."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Pero también podría ser algo para los dos."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Algo que les guste a los dos, mmm."
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Y si hacemos ambos?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "..."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Me caes bien.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "",
+                    "text": "Eso significa gastar más."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Ya me quedé sin presupuesto nomás de pensarlo."
+                },
+                {
+                    "speaker": "",
+                    "text": "Muy tarde."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Bien."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Entonces tenemos..."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Pastel."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Casa del árbol."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Regalo."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Mucho mejor."
+                },
+                {
+                    "speaker": "",
+                    "text": "Ahora parece un plan."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Mi dibujo se entendía!"
+                },
+                {
+                    "speaker": "",
+                    "text": "Tu versión tenía siete flechas apuntando al mismo dibujo."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Eran flechas importantes."
+                },
+                {
+                    "speaker": "",
+                    "text": "Una decía \"AAAA\"."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Obvio, era la parte más emocionante.",
+                    "next": "first_task_intro"
+                },
+                {
+                    "id": "first_task_intro",
+                    "speaker": "Samael",
+                    "text": "Ahora viene la decisión difícil."
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Cuál?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¿Qué hacemos primero?"
+                },
+                {
+                    "id": "choice_first_task",
+                    "speaker": "",
+                    "text": "",
+                    "choices": [
+                        {
+                            "text": "Empezar con el pastel.",
+                            "effects": {
+                                "samaelHappiness": 1
+                            },
+                            "next": "first_task_cake",
+                            "set": {
+                                "firstTask": "cake"
+                            }
+                        },
+                        {
+                            "text": "Empezar con la casa del árbol.",
+                            "effects": {
+                                "samaelHappiness": 2
+                            },
+                            "next": "first_task_tree",
+                            "set": {
+                                "firstTask": "tree"
+                            }
+                        },
+                        {
+                            "text": "Empezar con el regalo.",
+                            "effects": {
+                                "samaelHappiness": 1
+                            },
+                            "next": "first_task_gift",
+                            "set": {
+                                "firstTask": "gift"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "id": "first_task_cake",
+                    "speaker": "Samael",
+                    "text": "¡El pastel!",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Perfecto."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Podemos buscar recetas."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Revisar ingredientes."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Y..."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Aprender a cocinar."
+                },
+                {
+                    "speaker": "",
+                    "text": "Eso último parece importante."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Detalles."
+                },
+                {
+                    "speaker": "",
+                    "text": "La libreta ahora tiene \"PRIMERO!!!\" junto al dibujo del pastel.",
+                    "next": "final_plan"
+                },
+                {
+                    "id": "first_task_tree",
+                    "speaker": "Samael",
+                    "text": "¡La casa del árbol!",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Esa era mi favorita."
+                },
+                {
+                    "speaker": "",
+                    "text": "Entonces ya habías decidido."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "No."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Bueno."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Quizá."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Pero quería que tú eligieras."
+                },
+                {
+                    "speaker": "",
+                    "text": "La libreta ahora tiene \"PRIMERO!!!\" junto al dibujo de la casa."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Tenemos muchísimo que decorar."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Va a quedar increíble.",
+                    "next": "final_plan"
+                },
+                {
+                    "id": "first_task_gift",
+                    "speaker": "Samael",
+                    "text": "¿El regalo?",
+                    "character": {
+                        "sprite": "assets/characters/Samael/pensative.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Bien."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Tenemos un pequeño problema."
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Cuál?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Que sigo sin tener ninguan idea."
+                },
+                {
+                    "speaker": "",
+                    "text": "Entonces empezaremos por ahí."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "..."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Bueno, no lo había pensado así."
+                },
+                {
+                    "speaker": "",
+                    "text": "La libreta ahora tiene \"PRIMERO!!!\" junto al regalo."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Bien."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Voy a hacerles preguntas sin que se den cuenta."
+                },
+                {
+                    "speaker": "",
+                    "text": "No lo digas así."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Demasiado tarde.",
+                    "next": "final_plan"
+                },
+                {
+                    "id": "final_plan",
+                    "speaker": "",
+                    "text": "OPERACIÓN: NAVIDAD"
+                },
+                {
+                    "speaker": "",
+                    "text": "☐ Pastel\n☐ Casa del árbol\n☐ Regalo"
+                },
+                {
+                    "speaker": "",
+                    "text": "La primera actividad elegida está marcada con \"PRIMERO!!!\"."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Listo."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Ahora sí tenemos un plan."
+                },
+                {
+                    "speaker": "",
+                    "text": "Tenemos tres cosas escritas."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Exacto."
+                },
+                {
+                    "speaker": "",
+                    "text": "Eso no es mucho."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Pero antes ni siquiera sabía por dónde empezar."
+                },
+                {
+                    "speaker": "",
+                    "text": "Eso sí."
+                },
+                {
+                    "speaker": "",
+                    "text": "Samael cierra la libreta.",
+                    "hideOverlay": true
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Entonces..."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Mañana empezamos.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Mañana?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Sí."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Necesito preparar algunas cosas."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Por cierto, he dejado un espacio entre una tarea y otra.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/focused.png"
+                    },
+                    "id": "ev1_2_366_0"
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Para qué?",
+                    "id": "ev1_2_366_1"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Para las cosas inesperadas.",
+                    "id": "ev1_2_366_2"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Papá dice que siempre hay algo que no sale como lo planeaste.",
+                    "id": "ev1_2_366_3"
+                },
+                {
+                    "speaker": "",
+                    "text": "Suena a que habla por experiencia.",
+                    "id": "ev1_2_366_4"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Muchísima experiencia.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/smug.png"
+                    },
+                    "id": "ev1_2_366_5"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Una vez quiso hacer desayuno sorpresa y acabamos pidiendo comida. ¡No encontraba la sartén!",
+                    "id": "ev1_2_366_6"
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Y se enojó?",
+                    "id": "ev1_2_366_7"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Al principio sí. Pero luego hasta se rio.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/soft_smile.png"
+                    },
+                    "id": "ev1_2_366_8"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Entonces, si algo nos sale mal, tampoco pasa nada. Lo arreglamos.",
+                    "id": "ev1_2_366_9"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Y no pienso tirar mi libreta, por cierto.",
+                    "id": "ev1_2_366_10"
+                },
+                {
+                    "speaker": "",
+                    "text": "Eso no lo podemos negar.",
+                    "id": "ev1_2_366_11"
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Y ahora?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Ahora..."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Podría seguir jugando."
+                },
+                {
+                    "speaker": "",
+                    "text": "Claro."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "O podría hacer algo productivo."
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Lo harás?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "No."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Nos vemos pronto."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Ah."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Gracias por aguantar todas mis ideas.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/neutral.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "",
+                    "text": "De nada."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Sabía que..."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "..."
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Qué?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Nada."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Nada, que... tuve suerte de que fueras tú.",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "",
+                    "text": "Ajá."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Nos vemos!"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "..."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Oye, tú también descansa, ¿sí?",
+                    "character": {
+                        "sprite": "assets/characters/Samael/neutral.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "speaker": "",
+                    "text": "¿Hm?"
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "Nada."
+                },
+                {
+                    "speaker": "Samael",
+                    "text": "¡Buenas noches!",
+                    "character": {
+                        "sprite": "assets/characters/Samael/happy.png",
+                        "position": "right"
+                    }
+                },
+                {
+                    "id": "end_scene_2",
+                    "speaker": "",
+                    "text": "",
+                    "character": {
+                        "hide": true
+                    },
+                    "endScene": true,
+                    "musicFadeOut": true,
+                    "fadeToBlack": true
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#dbeaf3">
+    <title>Merry Christmas</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/menu.css">
+    <link rel="stylesheet" href="css/dialogue.css">
+    <link rel="stylesheet" href="css/transitions.css">
+</head>
+<body>
+    <!-- Pantalla de entrada: el clic permite iniciar la música del usuario. -->
+    <div id="start-screen">
+        <div class="start-content">
+            <span class="winter-flake" aria-hidden="true">❄</span>
+            <h1>Merry Christmas</h1>
+            <button type="button" class="start-button">Haz clic para comenzar <span aria-hidden="true">→</span></button>
+        </div>
+    </div>
+
+    <!-- Menú principal -->
+    <main id="main-menu">
+        <div class="menu-panel">
+            <div class="title-decoration" aria-hidden="true"><span></span> ❄ <span></span></div>
+            <h1 class="game-title">Merry<br>Christmas</h1>
+            <div class="menu-buttons">
+                <button type="button" class="menu-button primary" id="new-game">Nuevo juego</button>
+                <button type="button" class="menu-button" id="continue-game">Continuar</button>
+                <button type="button" class="menu-button" id="load-game">Cargar partida</button>
+                <button type="button" class="menu-button" id="options">Opciones</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Opciones y partidas -->
+    <div id="options-panel" class="options-panel hidden" role="dialog" aria-modal="true" aria-labelledby="options-title">
+        <div class="options-box modal-box">
+            <h2 id="options-title">Opciones</h2>
+            <div class="option-item">
+                <label for="music-volume">Música</label>
+                <span id="music-volume-value">50%</span>
+                <input type="range" id="music-volume" min="0" max="1" step="0.01" value="0.5">
+            </div>
+            <div class="modal-actions">
+                <button type="button" class="primary" id="close-options">Volver</button>
+                <button type="button" id="exit-game">Cerrar juego</button>
+            </div>
+            <p id="exit-message" class="exit-message" role="status"></p>
+        </div>
+    </div>
+
+    <div id="load-panel" class="load-panel hidden" role="dialog" aria-modal="true" aria-labelledby="load-title">
+        <div class="load-box modal-box">
+            <h2 id="load-title">Cargar partida</h2>
+            <div class="save-slots">
+                <button type="button" class="save-slot" id="slot-1"><span class="slot-title">Slot 1</span><span class="slot-info">Partida vacía</span></button>
+                <button type="button" class="save-slot" id="slot-2"><span class="slot-title">Slot 2</span><span class="slot-info">Partida vacía</span></button>
+                <button type="button" class="save-slot" id="slot-3"><span class="slot-title">Slot 3</span><span class="slot-info">Partida vacía</span></button>
+            </div>
+            <button type="button" id="close-load">Volver</button>
+        </div>
+    </div>
+
+    <!-- Pantalla de capítulo -->
+    <div id="chapter-screen" class="chapter-screen hidden">
+        <div class="chapter-content">
+            <span class="winter-flake" aria-hidden="true">❄</span>
+            <p id="chapter-number">Capítulo 1</p>
+            <h1 id="chapter-title">Sueño</h1>
+            <p class="chapter-continue">Haz clic para continuar</p>
+        </div>
+    </div>
+
+    <!-- Juego -->
+    <main id="game-screen" class="game-screen hidden">
+        <div id="scene-background"></div>
+        <div id="game-controls">
+            <button type="button" id="game-skip">Saltar</button>
+            <button type="button" id="game-save">Guardar</button>
+            <button type="button" id="game-exit">Salir</button>
+        </div>
+        <div id="character-layer"></div>
+        <div id="scene-overlay-layer"></div>
+        <div id="choice-container" class="hidden"></div>
+        <div id="dialogue-box">
+            <div id="speaker-name"></div>
+            <div id="dialogue-text"></div>
+            <div id="dialogue-next" aria-hidden="true">◆</div>
+        </div>
+    </main>
+
+    <!-- Guardar / salir -->
+    <div id="exit-confirmation" class="exit-confirmation hidden" role="dialog" aria-modal="true" aria-labelledby="exit-title">
+        <div class="exit-confirmation-box modal-box">
+            <h2 id="exit-title">¿Salir del juego?</h2>
+            <p>Tienes progreso sin guardar. ¿Quieres guardarlo antes de salir?</p>
+            <div class="exit-confirmation-buttons modal-actions">
+                <button type="button" class="primary" id="save-before-exit">Guardar y salir</button>
+                <button type="button" id="exit-without-saving">Salir sin guardar</button>
+                <button type="button" id="cancel-exit">Cancelar</button>
+            </div>
+        </div>
+    </div>
+    <div id="overwrite-panel" class="overwrite-panel hidden" role="dialog" aria-modal="true" aria-labelledby="overwrite-title">
+        <div class="overwrite-box modal-box">
+            <h2 id="overwrite-title">Reemplazar partida</h2>
+            <p>Todos los slots están ocupados. Elige cuál quieres reemplazar.</p>
+            <div class="overwrite-slots">
+                <button type="button" class="overwrite-slot" data-slot="1">Slot 1</button>
+                <button type="button" class="overwrite-slot" data-slot="2">Slot 2</button>
+                <button type="button" class="overwrite-slot" data-slot="3">Slot 3</button>
+            </div>
+            <button type="button" id="cancel-overwrite">Cancelar</button>
+        </div>
+    </div>
+    <div id="overwrite-confirmation" class="overwrite-confirmation hidden" role="dialog" aria-modal="true" aria-labelledby="overwrite-confirm-title">
+        <div class="overwrite-confirmation-box modal-box">
+            <h2 id="overwrite-confirm-title">¿Sobrescribir partida?</h2>
+            <p id="overwrite-message">¿Seguro que quieres sobrescribir este slot?</p>
+            <div class="overwrite-confirmation-buttons modal-actions">
+                <button type="button" class="primary" id="confirm-overwrite">Aceptar</button>
+                <button type="button" id="cancel-overwrite-confirmation">Cancelar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pantalla final -->
+    <div id="ending-screen" class="chapter-screen hidden">
+        <div class="chapter-content final-content">
+            <span class="winter-flake" aria-hidden="true">✦</span>
+            <p class="final-label">Merry Christmas</p>
+            <h1 id="ending-title">Fin</h1>
+            <p>Gracias por compartir esta Navidad.</p>
+            <div class="ending-actions">
+                <button type="button" id="ending-certificate">Ver mi certificado</button>
+                <button type="button" class="primary" id="ending-menu">Volver al menú</button>
+            </div>
+        </div>
+    </div>
+    <!-- El certificado se puede leer sin prisas a pantalla completa. -->
+    <div id="certificate-viewer" class="hidden" role="dialog" aria-modal="true" aria-label="Certificado My White Lily">
+        <img id="certificate-full-image" alt="Certificado estelar My White Lily, regalo de Jann para Sam">
+        <div class="certificate-actions">
+            <a href="assets/icons/MyLotus.webp" download="My_White_Lily.webp">Guardar certificado</a>
+            <button type="button" id="close-certificate">Volver</button>
+        </div>
+    </div>
+    <div id="game-notice" class="hidden" role="status"></div>
+    <div id="transition-overlay"></div>
+    <audio id="bg-music" loop>
+        <source src="audio/music/menu_music.mp3" type="audio/mpeg">
+    </audio>
+    <script src="js/dialogue.js"></script>
+    <script src="js/characters.js"></script>
+    <script src="js/choices.js"></script>
+    <script src="js/scenes.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
